@@ -1,0 +1,27 @@
+# Include README and license files
+include README.md
+include LICENSE
+include biomedparse/README.md
+include biomedparse/LICENSE
+
+# Include configuration files
+recursive-include biomedparse/configs *.yaml
+recursive-include biomedparse/assets *
+
+# Include inference utilities
+recursive-include biomedparse/inference_utils *.py *.json
+
+# Include requirements files
+recursive-include biomedparse/assets/requirements *.txt
+
+# Include example files (optional)
+recursive-include biomedparse/examples *
+
+# Exclude unwanted files
+global-exclude __pycache__
+global-exclude *.py[cod]
+global-exclude .DS_Store
+global-exclude *.so
+global-exclude .git*
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]

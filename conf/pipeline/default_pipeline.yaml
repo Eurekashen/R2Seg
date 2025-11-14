@@ -1,0 +1,53 @@
+_target_: tta_pipeline.config.PipelineConfig
+output_dir: pipeline_outputs
+
+llm:
+  _target_: tta_pipeline.config.LLMConfig
+  model: qwen3-0.6b
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  system_prompt: >
+    You are an expert radiologist assisting with anatomy-aware planning.
+    Return a concise JSON object with anchor organs, reasoning steps, and ROI instructions.
+  temperature: 0.2
+  max_tokens: 512
+
+biomedparse:
+  _target_: tta_pipeline.config.BiomedParseConfig
+  config_files:
+    - configs/biomedparse_inference.yaml
+  weights_path: pretrained/biomedparse_v1.pt
+  device: cuda
+  tta_aggregation: max
+  prompts_for_anchor:
+    urinary_bladder: ["urinary bladder"]
+    pancreas: ["pancreas"]
+    stomach: ["stomach"]
+    spleen: ["spleen"]
+    left_kidney: ["left kidney"]
+    right_kidney: ["right kidney"]
+
+roi:
+  _target_: tta_pipeline.config.ROIConfig
+  padding_mm: 30.0
+  padding_slices: 3
+  scale_jitter: [0.8, 1.0, 1.2]
+  enforce_square: true
+
+stats:
+  _target_: tta_pipeline.config.StatisticalTestConfig
+  alpha: 0.05
+  kernel_bandwidth: null
+  min_pixels: 50
+  max_samples: 4000
+
+mitigation:
+  _target_: tta_pipeline.config.FalsePositiveMitigationConfig
+  enabled: false
+  ks_pvalue_threshold: 0.25
+  positive_ratio_threshold: 0.0002
+  positive_probability_threshold: 0.45
+  max_probability_threshold: 0.45
+  min_candidate_area: 80
+  min_candidate_probability: 0.5
+  min_control_intersection: 0.05
+  case_score_threshold: 2.0

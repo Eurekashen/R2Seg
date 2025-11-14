@@ -1,0 +1,20 @@
+defaults:
+  - pipeline: default_pipeline
+  - _self_
+
+runtime:
+  input_dir: "/home/lk/TTA_BioMed/tta_datasets/Bladder_Tumor_processed/Bladder_Tumor/train/"
+  output_dir: "batch_outputs"
+  concept: "bladder tumor"
+  modality: "MRI"
+  pixel_spacing: [1.0, 1.0]
+  recursive: false
+  enable_tta: true
+  save_intermediates: false
+  summary: true
+  enable_fp_mitigation: false
+
+hydra:
+  run:
+    dir: .
+  output_subdir: null

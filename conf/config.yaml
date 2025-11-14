@@ -1,0 +1,18 @@
+defaults:
+  - pipeline: default_pipeline
+  - _self_
+
+runtime:
+  image: "./examples/bladder/test/Center1_002_axial_slice_005_MR_bladder.png"        # override via command line, e.g. python ... runtime.image=/path/to.png
+  concept: "bladder tumor"
+  modality: "MRI"
+  pixel_spacing: [1.0, 1.0]
+  enable_tta: true
+  output_dir: "cli_outputs"
+  save_intermediates: true
+  enable_fp_mitigation: false
+
+hydra:
+  run:
+    dir: .
+  output_subdir: null
