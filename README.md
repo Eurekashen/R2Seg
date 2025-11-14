@@ -3,9 +3,9 @@
 <p align="center">
   <strong>Shuaike Shen<sup>1*</sup>, Ke Liu<sup>3*</sup>, Jiaqing Xie<sup>4</sup>, Shangde Gao<sup>3</sup>,<br>
   Chunhua Shen<sup>3</sup>, Ge Liu<sup>5</sup>, Mireia Crispin-Ortuzar<sup>2</sup>, Shangqi Gao<sup>2†</sup></strong><br>
-  <span>1 Carnegie Mellon University &nbsp;·&nbsp; 2 University of Cambridge &nbsp;·&nbsp; 3 Zhejiang University</span><br>
-  <span>4 ETH Zurich &nbsp;·&nbsp; 5 University of Illinois Urbana-Champaign</span><br>
-  <em>* Equal contribution &nbsp;·&nbsp; † Corresponding authors</em><br>
+  <span><sup>1</sup> Carnegie Mellon University &nbsp;·&nbsp; <sup>2</sup> University of Cambridge &nbsp;·&nbsp; <sup>3</sup> Zhejiang University</span><br>
+  <span><sup>4</sup> ETH Zurich &nbsp;·&nbsp; <sup>5</sup> University of Illinois Urbana-Champaign</span><br>
+  <em><sup>*</sup> Equal contribution &nbsp;·&nbsp; <sup>†</sup> Corresponding authors</em><br>
   <code>shuaikes@andrew.cmu.edu</code> · <code>kliu@zju.edu.cn</code> · <code>sg2162@cam.ac.uk</code>
 </p>
 
