@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="description"
+      content="R<sup>2</sup>Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection">
+    <meta name="keywords"
+      content="AI4Science, Crystal, LLM">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning
+      and Statistical Rejection
+    </title>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <!-- <script async
+      src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script> -->
+    <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+      rel="stylesheet">
+
+    <link rel="stylesheet" href="./static/css/bulma.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+    <link rel="icon" href="./static/images/favicon.ico">
+
+    <script
+      src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="./static/js/fontawesome.all.min.js"></script>
+    <script src="./static/js/bulma-carousel.min.js"></script>
+    <script src="./static/js/bulma-slider.min.js"></script>
+    <script src="./static/js/index.js"></script>
+  </head>
+  <body>
+
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+      <div class="navbar-brand">
+        <a role="button" class="navbar-burger" aria-label="menu"
+          aria-expanded="false">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu">
+        <div class="navbar-start"
+          style="flex-grow: 1; justify-content: center;">
+          <a class="navbar-item" href="https://github.com/Eurekashen">
+            <span class="icon">
+              <i class="fas fa-home"></i>
+            </span>
+          </a>
+
+          <!-- <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link">
+              More Research
+            </a>
+            <div class="navbar-dropdown">
+              <a class="navbar-item"
+                href="https://arxiv.org/abs/2406.03141">
+                FADiff
+              </a>
+              <a class="navbar-item"
+                href="https://arxiv.org/abs/2306.16270">
+                S2SNet
+              </a>
+              <a class="navbar-item"
+                href="https://proceedings.mlr.press/v216/xu23b.html">
+                GE-ViT
+              </a>
+            </div> -->
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">R<sup>2</sup>Seg:
+              Training-Free OOD Medical Tumor Segmentation via Anatomical
+              Reasoning and Statistical Rejection</h1>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a
+                  href="https://eurekashen.github.io/">
+                  Shuaike Shen<sup>1*</sup>
+                </a>
+              </span>,
+              <span class="author-block">
+                <a href="https://zjukeliu.github.io/"> Ke Liu<sup>3*</sup>
+                </a>
+              </span>,
+              <span class="author-block">
+                <a href="https://jiaqingxie.github.io/"> Jiaqing
+                  Xie<sup>4</sup>
+                </a></span>,
+              <span class="author-block">
+                <a href="https://sender666.github.io/">Shangde
+                  Gao<sup>3</sup>
+                </a></span>,
+              <br>
+              <span class="author-block">
+                <a href="https://cshen.github.io/">Chunhua
+                  Shen<sup>3</sup></a>
+              </span>,
+              <span class="author-block">
+                <a
+                  href="https://www.mit.edu/~geliu/">Ge
+                  Liu<sup>5</sup></a>
+              </span>,
+              <span class="author-block">
+                <a
+                  href="https://www.earlycancer.cam.ac.uk/dr-mireia-crispin">
+                  Mireia Crispin-Ortuzar<sup>2</sup>
+                </a>
+              </span>,
+              <span class="author-block">
+                <a
+                  href="https://shangqigao.github.io/">
+                  Shangqi Gao<sup>2&#9993;</sup>
+                </a>
+              </div>
+
+              <div class="is-size-5 publication-authors">
+                <!-- <span class="author-block"><b>IJCAI'25</b></span>
+                    </b></span> -->
+                <!-- <br> -->
+                <span class="author-block"><sup>1</sup>Carnegie Mellon
+                  University, <sup>2</sup>University of Cambridge,
+                  <sup>3</sup>Zhejiang University, <br><sup>4</sup>ETH Zurich,
+                  <sup>5</sup>University of Illinois Urbana-Champaign</span>
+                <br>
+                <span class="author-block"> <sup>&#9993;</sup>denotes
+                  correspondance</span>
+                <br>
+                <span class="author-block"><sup>*</sup>denotes equal
+                  contribution</span>
+              </div>
+
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <!-- PDF Link. -->
+                  <span class="link-block">
+                    <a href="https://github.com/Eurekashen/R2Seg"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                      </span>
+                      <span>Arxiv</span>
+                    </a>
+                  </span>
+                  <!-- Code Link. -->
+                  <span class="link-block">
+                    <a href="https://github.com/Eurekashen/R2Seg"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fab fa-github"></i>
+                      </span>
+                      <span>Code</span>
+                    </a>
+                  </span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container is-max-desktop">
+        <!-- Abstract. -->
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Abstract</h2>
+            <div class="content has-text-justified">
+              <p>
+                Foundation models for medical image segmentation struggle under
+                out-of-distribution (OOD) shifts, often producing fragmented
+                false positives on OOD tumors.
+                We introduce <strong>R<sup>2</sup>-Seg</strong>, a
+                <strong>training-free</strong> framework for robust OOD tumor
+                segmentation that operates via a two-stage
+                <strong>Reason-and-Reject</strong> process.
+                First, the <strong>Reason</strong> step employs an LLM-guided
+                anatomical reasoning planner to localize organ anchors and
+                generate multi-scale ROIs.
+                Second, the <strong>Reject</strong> step applies two-sample
+                statistical testing to candidates generated by a frozen
+                foundation model (BiomedParse) within these ROIs.
+                This statistical rejection filter retains only candidates
+                significantly different from normal tissue, effectively
+                suppressing false positives.
+                Our framework requires no parameter updates, making it
+                compatible with zero-update test-time augmentation and avoiding
+                catastrophic forgetting.
+                On multi-center and multi-modal tumor segmentation benchmarks,
+                <strong>R<sup>2</sup>-Seg</strong> substantially improves Dice,
+                specificity, and sensitivity over strong baselines and the
+                original foundation models.
+                Code is available at
+                <a href="https://github.com/Eurekashen/R2Seg" target="_blank"
+                  rel="noreferrer">https://github.com/Eurekashen/R2Seg</a>.
+
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--/ Abstract. -->
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container is-max-desktop">
+
+        <!-- OOD Test-time Adaptation -->
+        <div class="columns is-centered">
+          <div class="column is-full-width">
+            <h2 class="title is-3">OOD Test-time Adaptation</h2>
+            <div class="columns is-vcentered">
+              <div class="column is-half">
+                <div class="content has-text-justified">
+                  <p>
+                    Let <em>I<sub>in</sub> ∈ 𝒱<sub>in</sub></em> and
+                    <em>I<sub>out</sub> ∈ 𝒱<sub>out</sub></em> denote images
+                    from in-distribution and out-of-distribution vision domains,
+                    respectively, and let <em>c ∈ 𝒞</em> be a textual prompt.
+                    The vision encoder <em>p<sub>vis</sub>(· |
+                      I<sub>in</sub>)</em> maps images to vision embeddings
+                    <em>Z<sub>vis</sub></em>, and the language encoder
+                    <em>p<sub>txt</sub>(· | c)</em> maps texts to language
+                    embeddings <em>Z<sub>txt</sub></em>.
+                  </p>
+                  <p>
+                    When the vision embeddings are well separated, the model can
+                    distinguish foreground from background by aligning text
+                    embeddings with foreground embeddings using a single
+                    decision boundary (figure left).
+                    In medical imaging, however, protocols vary across scanners,
+                    tumor sites, and modalities, causing large changes in field
+                    of view, artifacts, and noise.
+                    Vision embeddings for OOD samples then become poorly
+                    separated and the decision boundary is biased, so many
+                    background structures are misclassified as tumors, leading
+                    to high false-positive rates and potentially harmful
+                    over-diagnosis (figure right).
+                  </p>
+
+                </div>
+              </div>
+              <div class="column is-half">
+                <img src="assets/readmes/TTA_ID_OOD_new.png"
+                  alt="OOD illustration" style="width: 100%;" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- R2-Seg Pipeline -->
+        <div class="columns is-centered">
+          <div class="column is-full-width">
+            <h2 class="title is-3">R<sup>2</sup>-Seg Pipeline</h2>
+            <div class="content has-text-justified">
+              <p>
+                Overview of R<sup>2</sup>-Seg pipeline. Top row: LLM-based
+                segmentation planning and ROI construction; middle row:
+                BioMedParse-based tumor segmentation and candidate extraction;
+                bottom row: Statistical two-sample test and false discovery
+                rate control.
+              </p>
+            </div>
+
+            <div class="content has-text-centered">
+              <img src="./assets/readmes/RxTTA.png" width="90%">
+            </div>
+            <br />
+          </div>
+        </div>
+
+        <!-- Statistics of Mat-Instruction -->
+        <div class="columns is-centered">
+          <div class="column is-full-width">
+            <h2 class="title is-3">Experiments</h2>
+            <div class="content has-text-justified">
+              <p>
+                Visualization of segmentation results for both in-distribution
+                and out-of-distribution tumor types
+              </p>
+              <div class="columns is-centered">
+                <img
+                  src="./assets/readmes/exp_vis.png"
+                  alt="Experimental Results" style="max-width:100%;">
+              </div>
+
+              <div class="columns is-vcentered">
+                <div class="column">
+                  <img src="assets/readmes/table2.png" alt="Image 1"
+                    style="width: 92%;">
+                </div>
+                <div class="column">
+                  <img src="assets/readmes/table3.png" alt="Image 2"
+                    style="width: 110%;">
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Experiments
+        <div class="columns is-centered">
+          <div class="column is-full-width">
+            <h2 class="title is-3">Experiments</h2>
+            <div class="content has-text-justified">
+              <p>
+                We conduct extensive experiments on fine-tuning LLaMA
+                with
+                our
+                Mat-Instruction dataset. The results demonstrate the
+                effectiveness of our dataset in advancing progress for
+                materials
+                science.
+              </p>
+              <div class="content has-text-centered">
+                <img src="./static/images/results.jpg"
+                  alt="Experimental Results" style="max-width:90%;">
+              </div>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+    </section>
+
+    <!-- <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <h2 class="title">BibTeX</h2>
+        <pre><code>
+@inproceedings{Mat-Instruct,
+  title={Mat-Instructions: A Large-Scale Inorganic Material Instruction Dataset for Large Language Models},
+  author={Ke Liu and Shangde Gao and Yichao Fu and Xiaoliang Wu and Shuo Tong and Ajitha Rajan},
+  booktitle={IJCAI 2025},
+  year={2025},
+}
+      </code></pre>
+      </div>
+    </section> -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="content has-text-centered">
+          <a class="icon-link"
+            href="https://scholar.google.com/citations?user=1-CaJnAAAAAJ&hl=en">
+            <i class="fas fa-file-pdf"></i>
+          </a>
+          <a class="icon-link" href="https://github.com/Eurekashen"
+            class="external-link" disabled>
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+        <div class="columns is-centered">
+          <div class="column is-8">
+            <div class="content">
+              <p>
+                This website is licensed under a <a rel="license"
+                  href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+                  Commons Attribution-ShareAlike 4.0 International
+                  License</a>.
+              </p>
+              <p>
+                This means you are free to borrow the <a
+                  href="https://github.com/nerfies/nerfies.github.io">source
+                  code</a> of this website,
+                we just ask that you link back to this page in the
+                footer.
+                Please remember to remove the analytics code included in
+                the
+                header of the website which
+                you do not want on your website.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
