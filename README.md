@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Paper-coming%20soon-9cf?style=flat-square&logo=readthedocs" alt="Paper"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Project%20Website-pending-ff69b4?style=flat-square&logo=vercel" alt="Website"></a>
+  <a href="https://arxiv.org/abs/2511.12691"><img src="https://img.shields.io/badge/Paper--9cf?style=flat-square&logo=readthedocs" alt="Paper"></a>
+  <a href="https://eurekashen.github.io/R2Seg/"><img src="https://img.shields.io/badge/Project%20Website--ff69b4?style=flat-square&logo=vercel" alt="Website"></a>
   <a href="https://github.com/microsoft/BiomedParse"><img src="https://img.shields.io/badge/Built%20on-BiomedParse-2c7?style=flat-square&logo=microsoft" alt="Built on BiomedParse"></a>
 </p>
 
@@ -124,9 +124,19 @@ All Hydra scripts aggressively free CUDA cache between slices and record summari
 
 
 ## 📚 Citation
-If you build on this repository, please cite the original BiomedParse publication:
+If you build on this repository, please cite us and the original BiomedParse publication:
 
 ```bibtex
+@misc{shen2025r2segtrainingfreeoodmedical,
+      title={R$^{2}$Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection}, 
+      author={Shuaike Shen and Ke Liu and Jiaqing Xie and Shangde Gao and Chunhua Shen and Ge Liu and Mireia Crispin-Ortuzar and Shangqi Gao},
+      year={2025},
+      eprint={2511.12691},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2511.12691}, 
+}
+
 @article{zhao2025foundation,
   title={A foundation model for joint segmentation, detection and recognition of biomedical objects across nine modalities},
   author={Zhao, Theodore and Gu, Yu and Yang, Jianwei and Usuyama, Naoto and Lee, Ho Hin and Kiblawi, Sid and Naumann, Tristan and Gao, Jianfeng and Crabtree, Angela and Abel, Jacob and others},
