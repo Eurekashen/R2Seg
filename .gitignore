@@ -147,3 +147,5 @@ scripts/eval_bladder.sh
 eval_outputs_sample_datasets/**/*.png
 scripts/tta_best_slices/
 scripts/R2Seg_img/
+tmp/
+poster/
