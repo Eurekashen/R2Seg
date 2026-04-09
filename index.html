@@ -6,25 +6,25 @@
 
   <!-- Primary Meta Tags -->
   <meta name="title" content="R²-Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection">
-  <meta name="description" content="R²-Seg is a training-free framework for robust out-of-distribution tumor segmentation using LLM-guided anatomical reasoning and statistical hypothesis testing.">
-  <meta name="keywords" content="medical image segmentation, out-of-distribution, foundation model, LLM reasoning, statistical testing, BiomedParse, tumor segmentation">
+  <meta name="description" content="R²-Seg is a training-free framework for robust out-of-distribution tumor segmentation using LLM-guided anatomical reasoning and statistical hypothesis testing. CVPR 2026 Oral.">
+  <meta name="keywords" content="medical image segmentation, out-of-distribution, foundation model, LLM reasoning, statistical testing, BiomedParse, tumor segmentation, CVPR 2026">
   <meta name="author" content="Shuaike Shen, Ke Liu, Jiaqing Xie, Shangde Gao, Chunhua Shen, Ge Liu, Mireia Crispin-Ortuzar, Shangqi Gao">
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:title" content="R²-Seg: Training-Free OOD Medical Tumor Segmentation">
-  <meta property="og:description" content="A training-free framework combining LLM-guided anatomical reasoning with statistical rejection for robust OOD tumor segmentation.">
+  <meta property="og:description" content="A training-free Reason-and-Reject framework for robust OOD tumor segmentation. CVPR 2026 Oral.">
   <meta property="og:url" content="https://eurekashen.github.io/R2Seg/">
   <meta property="og:image" content="https://eurekashen.github.io/R2Seg/assets/readmes/RxTTA.png">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="R²-Seg: Training-Free OOD Medical Tumor Segmentation">
-  <meta name="twitter:description" content="A training-free framework combining LLM-guided anatomical reasoning with statistical rejection for robust OOD tumor segmentation.">
+  <meta name="twitter:description" content="A training-free Reason-and-Reject framework for robust OOD tumor segmentation. CVPR 2026 Oral.">
   <meta name="twitter:image" content="https://eurekashen.github.io/R2Seg/assets/readmes/RxTTA.png">
 
-  <!-- Academic/Research Specific -->
+  <!-- Academic / Citation -->
   <meta name="citation_title" content="R²-Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection">
   <meta name="citation_author" content="Shen, Shuaike">
   <meta name="citation_author" content="Liu, Ke">
@@ -54,7 +54,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,700|Noto+Sans:400,500,600,700&display=swap" rel="stylesheet">
 
   <!-- JS -->
   <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
@@ -89,21 +89,24 @@
 </head>
 <body>
 
-  <!-- Scroll to Top Button -->
+  <!-- Scroll to Top -->
   <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
     <i class="fas fa-chevron-up"></i>
   </button>
 
   <main id="main-content">
 
-  <!-- Hero Section -->
+  <!-- ==================== Hero ==================== -->
   <section class="hero">
     <div class="hero-body">
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
 
-            <h1 class="title is-1 publication-title">R<sup>2</sup>-Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection</h1>
+            <h1 class="title is-1 publication-title">
+              R<sup>2</sup>-Seg: Training-Free OOD Medical Tumor Segmentation
+              via Anatomical Reasoning and Statistical Rejection
+            </h1>
 
             <div class="is-size-5 publication-authors">
               <span class="author-block">
@@ -135,66 +138,52 @@
 
             <div class="is-size-5 publication-authors">
               <span class="author-block">
-                <sup>1</sup>Carnegie Mellon University,
-                <sup>2</sup>University of Cambridge,
-                <sup>3</sup>Zhejiang University,
+                <sup>1</sup>Carnegie Mellon University &nbsp;&middot;&nbsp;
+                <sup>2</sup>University of Cambridge &nbsp;&middot;&nbsp;
+                <sup>3</sup>Zhejiang University
                 <br>
-                <sup>4</sup>ETH Zurich,
+                <sup>4</sup>ETH Zurich &nbsp;&middot;&nbsp;
                 <sup>5</sup>University of Illinois Urbana-Champaign
               </span>
-              <br>
-              <span class="author-block publication-venue">CVPR 2026 Oral</span>
-              <br>
-              <span class="eql-cntrb"><small><sup>*</sup>Equal Contribution &nbsp;&middot;&nbsp; <sup>&#9993;</sup>Corresponding Author</small></span>
             </div>
 
-            <div class="column has-text-centered">
-              <div class="publication-links">
+            <div class="is-size-6 publication-authors" style="margin-top: 0.25rem;">
+              <span class="publication-venue">CVPR 2026 Oral</span>
+              <br>
+              <span class="eql-cntrb"><sup>*</sup>Equal Contribution &nbsp;&middot;&nbsp; <sup>&#9993;</sup>Corresponding Author</span>
+            </div>
 
-                <!-- ArXiv PDF -->
+            <!-- Action Buttons -->
+            <div class="column has-text-centered" style="margin-top: 0.5rem;">
+              <div class="publication-links">
                 <span class="link-block">
                   <a href="https://arxiv.org/pdf/2511.12691.pdf" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
-                    </span>
+                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
                     <span>Paper</span>
                   </a>
                 </span>
-
-                <!-- ArXiv Abstract -->
                 <span class="link-block">
                   <a href="https://arxiv.org/abs/2511.12691" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="ai ai-arxiv"></i>
-                    </span>
+                    <span class="icon"><i class="ai ai-arxiv"></i></span>
                     <span>arXiv</span>
                   </a>
                 </span>
-
-                <!-- Code -->
                 <span class="link-block">
                   <a href="https://github.com/Eurekashen/R2Seg" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
+                    <span class="icon"><i class="fab fa-github"></i></span>
                     <span>Code</span>
                   </a>
                 </span>
-
-                <!-- Poster -->
                 <span class="link-block">
                   <a href="poster/main.pdf" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-image"></i>
-                    </span>
+                    <span class="icon"><i class="fas fa-image"></i></span>
                     <span>Poster</span>
                   </a>
                 </span>
-
               </div>
             </div>
 
@@ -204,8 +193,37 @@
     </div>
   </section>
 
-  <!-- Abstract -->
+  <!-- ==================== Highlights ==================== -->
   <section class="section hero is-light">
+    <div class="container is-max-desktop">
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-icon icon-reason">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h4>LLM-Guided Reasoning</h4>
+          <p>Anatomical planning via LLM to localize anchor organs and generate multi-scale ROI proposals.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon icon-reject">
+            <i class="fas fa-filter"></i>
+          </div>
+          <h4>Statistical Rejection</h4>
+          <p>GPU-backed MMD permutation tests with FDR control to suppress false-positive candidates.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon icon-free">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h4>Training-Free</h4>
+          <p>Zero parameter updates &mdash; compatible with test-time augmentation, no catastrophic forgetting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Abstract ==================== -->
+  <section class="section">
     <div class="container is-max-desktop">
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
@@ -242,8 +260,8 @@
     </div>
   </section>
 
-  <!-- OOD Test-time Adaptation -->
-  <section class="section">
+  <!-- ==================== OOD Motivation ==================== -->
+  <section class="section hero is-light">
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column is-full-width">
@@ -252,25 +270,26 @@
             <div class="column is-half">
               <div class="content has-text-justified">
                 <p>
-                  When the vision embeddings are well separated, the model can
+                  When vision embeddings are well separated, the model can
                   distinguish foreground from background by aligning text
-                  embeddings with foreground embeddings using a single
-                  decision boundary (figure left).
+                  embeddings with a single decision boundary <em>(left)</em>.
+                </p>
+                <p>
                   In medical imaging, however, protocols vary across scanners,
-                  tumor sites, and modalities, causing large changes in field
-                  of view, artifacts, and noise.
-                  Vision embeddings for OOD samples then become poorly
-                  separated and the decision boundary is biased, so many
-                  background structures are misclassified as tumors, leading
-                  to high false-positive rates and potentially harmful
-                  over-diagnosis (figure right).
+                  tumor sites, and modalities. Vision embeddings for OOD samples
+                  become poorly separated, biasing the decision boundary so that
+                  background structures are misclassified as tumors &mdash;
+                  leading to high false-positive rates and potentially harmful
+                  over-diagnosis <em>(right)</em>.
                 </p>
               </div>
             </div>
             <div class="column is-half">
-              <img src="assets/readmes/TTA_ID_OOD_new.png"
-                alt="In-distribution vs out-of-distribution embedding separation"
-                loading="lazy" style="width: 100%; border-radius: 8px;">
+              <div class="figure-card">
+                <img src="assets/readmes/TTA_ID_OOD_new.png"
+                  alt="In-distribution vs out-of-distribution embedding separation"
+                  loading="lazy">
+              </div>
             </div>
           </div>
         </div>
@@ -278,56 +297,58 @@
     </div>
   </section>
 
-  <!-- R2-Seg Pipeline -->
-  <section class="section hero is-light">
+  <!-- ==================== Pipeline ==================== -->
+  <section class="section">
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column is-full-width">
           <h2 class="title is-3">R<sup>2</sup>-Seg Pipeline</h2>
-          <div class="content has-text-justified">
+          <div class="content has-text-justified" style="margin-bottom: 1.5rem;">
             <p>
-              Overview of the R<sup>2</sup>-Seg pipeline. <strong>Top row:</strong> LLM-based
-              segmentation planning and ROI construction. <strong>Middle row:</strong>
-              BioMedParse-based tumor segmentation and candidate extraction. <strong>Bottom row:</strong>
-              Statistical two-sample test and false discovery rate control.
+              <strong>Top row:</strong> LLM-based segmentation planning and ROI construction.
+              <strong>Middle row:</strong> BioMedParse-based tumor segmentation and candidate extraction.
+              <strong>Bottom row:</strong> Statistical two-sample test and false discovery rate control.
             </p>
           </div>
-          <div class="content has-text-centered">
+          <div class="figure-card">
             <img src="assets/readmes/RxTTA.png"
-              alt="R2-Seg pipeline overview showing reasoning and rejection stages"
-              loading="lazy" style="max-width: 95%; border-radius: 8px;">
+              alt="R2-Seg pipeline overview showing the Reason and Reject stages"
+              loading="lazy">
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Experiments -->
-  <section class="section">
+  <!-- ==================== Experiments ==================== -->
+  <section class="section hero is-light">
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column is-full-width">
           <h2 class="title is-3">Experiments</h2>
-          <div class="content has-text-justified">
+
+          <div class="content has-text-justified" style="margin-bottom: 1.5rem;">
             <p>
               Visualization of segmentation results for both in-distribution
               and out-of-distribution tumor types.
             </p>
           </div>
-          <div class="content has-text-centered">
+          <div class="figure-card" style="margin-bottom: 2rem;">
             <img src="assets/readmes/exp_vis.png"
               alt="Segmentation results for ID and OOD tumors"
-              loading="lazy" style="max-width: 100%; border-radius: 8px;">
+              loading="lazy">
           </div>
 
-          <div class="columns is-vcentered" style="margin-top: 1.5rem;">
+          <div class="columns" style="margin-top: 1rem;">
             <div class="column">
-              <img src="assets/readmes/table2.png" alt="Quantitative results table"
-                loading="lazy" style="width: 100%; border-radius: 6px;">
+              <div class="table-card">
+                <img src="assets/readmes/table2.png" alt="Quantitative results" loading="lazy">
+              </div>
             </div>
             <div class="column">
-              <img src="assets/readmes/table3.png" alt="Ablation study table"
-                loading="lazy" style="width: 100%; border-radius: 6px;">
+              <div class="table-card">
+                <img src="assets/readmes/table3.png" alt="Ablation study" loading="lazy">
+              </div>
             </div>
           </div>
         </div>
@@ -335,7 +356,7 @@
     </div>
   </section>
 
-  <!-- BibTeX -->
+  <!-- ==================== BibTeX ==================== -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <div class="bibtex-header">
@@ -366,8 +387,8 @@
         <div class="column is-8">
           <div class="content has-text-centered">
             <p>
-              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
-              adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              Built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
+              adopted from <a href="https://nerfies.github.io" target="_blank">Nerfies</a>.
               Licensed under <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
             </p>
           </div>
