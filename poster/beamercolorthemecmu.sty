@@ -1,0 +1,56 @@
+% CMU-accented color theme adapted for the Gemini beamerposter layout.
+% Enhanced with Reason (blue) / Reject (red) accent system.
+
+% ── Core palette ──────────────────────────────────────────────
+\definecolor{cmured}{RGB}{196,18,48}
+\definecolor{cmudark}{RGB}{58,0,10}
+\definecolor{cmublush}{RGB}{250,242,244}
+\definecolor{cmugray}{RGB}{243,243,243}
+\definecolor{ink}{RGB}{22,22,22}
+
+% ── Reason / Reject accents ───────────────────────────────────
+\definecolor{reasonblue}{RGB}{26,86,219}
+\definecolor{reasonbluetint}{RGB}{234,241,255}
+\definecolor{rejectred}{RGB}{196,18,48}
+\definecolor{rejectredtint}{RGB}{253,237,240}
+
+% ── Table accents ─────────────────────────────────────────────
+\definecolor{tablealt}{RGB}{245,246,250}
+\definecolor{bestval}{RGB}{26,86,219}
+
+% ── Beamer color assignments ─────────────────────────────────
+\setbeamercolor{palette primary}{fg=ink,bg=white}
+\setbeamercolor{palette secondary}{fg=ink,bg=white}
+\setbeamercolor{palette tertiary}{fg=white,bg=cmured}
+\setbeamercolor{palette quaternary}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=cmured}
+
+\setbeamercolor{headline}{fg=ink,bg=white}
+\setbeamercolor{headline title}{fg=cmured}
+\setbeamercolor{headline author}{fg=ink}
+\setbeamercolor{headline institute}{fg=ink}
+\setbeamercolor{headline rule}{bg=cmured}
+
+% Standard block — CMU red title bar
+\setbeamercolor{block title}{fg=white,bg=cmured}
+\setbeamercolor{block separator}{bg=cmudark}
+\setbeamercolor{block body}{fg=ink,bg=white}
+
+% Alert block — blush tint with red accent
+\setbeamercolor{block alerted title}{fg=cmudark,bg=cmublush}
+\setbeamercolor{block alerted separator}{bg=cmured}
+\setbeamercolor{block alerted body}{fg=ink,bg=cmublush}
+
+% Example block — neutral gray
+\setbeamercolor{block example title}{fg=cmudark,bg=cmugray}
+\setbeamercolor{block example separator}{bg=cmured}
+\setbeamercolor{block example body}{fg=ink,bg=cmugray}
+
+\setbeamercolor{heading}{fg=cmudark}
+\setbeamercolor{item}{fg=cmured}
+\setbeamercolor{footline}{fg=ink,bg=white}
+\setbeamercolor{bibliography item}{fg=ink}
+\setbeamercolor{bibliography entry author}{fg=ink}
+\setbeamercolor{bibliography entry title}{fg=ink}
+\setbeamercolor{bibliography entry location}{fg=ink}
+\setbeamercolor{bibliography entry note}{fg=ink}
