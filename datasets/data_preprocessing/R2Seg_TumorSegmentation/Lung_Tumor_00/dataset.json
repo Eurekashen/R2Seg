@@ -1,0 +1,271 @@
+{
+    "site": "lung",
+    "description": "non-small cell lung tumor segmentation",
+    "DOI": "10.48550/arXiv.1902.09063",
+    "licence": "CC-BY-SA 4.0",
+    "release": "1.0 03/06/2018",
+    "tensorImageSize": "3D",
+    "modality": {
+        "0": "CT"
+    },
+    "labels": {
+        "0": "background",
+        "1": "tumor"
+    },
+    "train": [
+        {
+            "image": "images/lung_064.nii.gz",
+            "label": "labels/lung_064_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_036.nii.gz",
+            "label": "labels/lung_036_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_066.nii.gz",
+            "label": "labels/lung_066_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_080.nii.gz",
+            "label": "labels/lung_080_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_028.nii.gz",
+            "label": "labels/lung_028_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_003.nii.gz",
+            "label": "labels/lung_003_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_081.nii.gz",
+            "label": "labels/lung_081_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_025.nii.gz",
+            "label": "labels/lung_025_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_005.nii.gz",
+            "label": "labels/lung_005_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_034.nii.gz",
+            "label": "labels/lung_034_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_048.nii.gz",
+            "label": "labels/lung_048_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_049.nii.gz",
+            "label": "labels/lung_049_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_071.nii.gz",
+            "label": "labels/lung_071_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_059.nii.gz",
+            "label": "labels/lung_059_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_084.nii.gz",
+            "label": "labels/lung_084_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_075.nii.gz",
+            "label": "labels/lung_075_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_043.nii.gz",
+            "label": "labels/lung_043_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_055.nii.gz",
+            "label": "labels/lung_055_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_054.nii.gz",
+            "label": "labels/lung_054_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_095.nii.gz",
+            "label": "labels/lung_095_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_069.nii.gz",
+            "label": "labels/lung_069_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_045.nii.gz",
+            "label": "labels/lung_045_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_070.nii.gz",
+            "label": "labels/lung_070_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_014.nii.gz",
+            "label": "labels/lung_014_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_062.nii.gz",
+            "label": "labels/lung_062_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_086.nii.gz",
+            "label": "labels/lung_086_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_046.nii.gz",
+            "label": "labels/lung_046_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_047.nii.gz",
+            "label": "labels/lung_047_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_042.nii.gz",
+            "label": "labels/lung_042_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_010.nii.gz",
+            "label": "labels/lung_010_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_061.nii.gz",
+            "label": "labels/lung_061_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_053.nii.gz",
+            "label": "labels/lung_053_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_093.nii.gz",
+            "label": "labels/lung_093_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_038.nii.gz",
+            "label": "labels/lung_038_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_009.nii.gz",
+            "label": "labels/lung_009_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_073.nii.gz",
+            "label": "labels/lung_073_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_058.nii.gz",
+            "label": "labels/lung_058_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_020.nii.gz",
+            "label": "labels/lung_020_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_015.nii.gz",
+            "label": "labels/lung_015_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_033.nii.gz",
+            "label": "labels/lung_033_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_023.nii.gz",
+            "label": "labels/lung_023_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_057.nii.gz",
+            "label": "labels/lung_057_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_083.nii.gz",
+            "label": "labels/lung_083_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_051.nii.gz",
+            "label": "labels/lung_051_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_029.nii.gz",
+            "label": "labels/lung_029_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_027.nii.gz",
+            "label": "labels/lung_027_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_041.nii.gz",
+            "label": "labels/lung_041_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_026.nii.gz",
+            "label": "labels/lung_026_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_031.nii.gz",
+            "label": "labels/lung_031_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_006.nii.gz",
+            "label": "labels/lung_006_seg.nii.gz"
+        }
+    ],
+    "test": [
+        {
+            "image": "images/lung_092.nii.gz",
+            "label": "labels/lung_092_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_001.nii.gz",
+            "label": "labels/lung_001_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_074.nii.gz",
+            "label": "labels/lung_074_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_065.nii.gz",
+            "label": "labels/lung_065_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_044.nii.gz",
+            "label": "labels/lung_044_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_096.nii.gz",
+            "label": "labels/lung_096_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_079.nii.gz",
+            "label": "labels/lung_079_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_004.nii.gz",
+            "label": "labels/lung_004_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_016.nii.gz",
+            "label": "labels/lung_016_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_037.nii.gz",
+            "label": "labels/lung_037_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_022.nii.gz",
+            "label": "labels/lung_022_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_018.nii.gz",
+            "label": "labels/lung_018_seg.nii.gz"
+        },
+        {
+            "image": "images/lung_078.nii.gz",
+            "label": "labels/lung_078_seg.nii.gz"
+        }
+    ]
+}

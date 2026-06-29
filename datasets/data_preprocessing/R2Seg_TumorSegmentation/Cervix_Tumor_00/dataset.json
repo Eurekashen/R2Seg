@@ -1,0 +1,288 @@
+{
+    "site": "cervix",
+    "description": "cervical tumor segmentation",
+    "DOI": "10.7937/ERZ5-QZ59",
+    "licence": "CC-BY-SA 4.0",
+    "release": "1.0 23/02/2023",
+    "tensorImageSize": "3D",
+    "modality": {
+        "1": "MR"
+    },
+    "labels": {
+        "0": "background",
+        "1": "uterus",
+        "2": "tumor"
+    },
+    "train": [
+        {
+            "image": "images/CCTH-A01_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A01_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A11_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A11_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A12_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A12_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A07_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A07_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B08_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B08_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A04_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A04_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A03_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A03_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A05_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A05_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B01_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B01_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B08_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B08_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A05_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A05_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B06_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B06_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A03_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A03_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A10_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A10_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B11_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B11_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B02_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B02_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A02_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A02_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A06_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A06_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B06_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B06_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B01_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B01_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B09_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B09_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A12_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A12_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B10_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B10_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A12_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A12_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A10_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A10_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A04_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A04_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B10_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B10_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B07_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B07_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B02_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B02_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B09_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B09_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B09_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B09_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B07_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B07_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A04_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A04_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A08_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A08_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B04_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B04_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B05_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B05_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A08_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A08_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B11_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B11_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B03_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B03_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A01_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A01_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B06_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B06_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B05_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B05_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B03_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B03_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A09_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A09_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A09_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A09_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B04_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B04_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A02_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A02_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B02_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B02_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A01_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A01_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A11_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A11_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B01_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B01_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B11_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B11_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A08_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A08_MR1_SAG_T2_seg.nii.gz"
+        }
+    ],
+    "test": [
+        {
+            "image": "images/CCTH-A03_MR3_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A03_MR3_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B03_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B03_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A09_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A09_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A06_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A06_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B05_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B05_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A07_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A07_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B10_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B10_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A05_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A05_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A11_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A11_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B04_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B04_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A07_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A07_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A02_MR1_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A02_MR1_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-A10_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-A10_MR2_SAG_T2_seg.nii.gz"
+        },
+        {
+            "image": "images/CCTH-B08_MR2_SAG_T2.nii.gz",
+            "label": "labels/CCTH-B08_MR2_SAG_T2_seg.nii.gz"
+        }
+    ]
+}

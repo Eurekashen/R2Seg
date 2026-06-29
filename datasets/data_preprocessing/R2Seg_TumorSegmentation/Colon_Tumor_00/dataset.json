@@ -1,0 +1,523 @@
+{
+    "site": "colon",
+    "description": "colorectal tumor segmentation",
+    "DOI": "10.48550/arXiv.1902.09063",
+    "licence": "CC-BY-SA 4.0",
+    "release": "1.0 06/08/2018",
+    "tensorImageSize": "3D",
+    "modality": {
+        "0": "CT"
+    },
+    "labels": {
+        "0": "background",
+        "14": "tumor"
+    },
+    "train": [
+        {
+            "image": "images/FLARE23_1267.nii.gz",
+            "label": "labels/FLARE23_1267_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1544.nii.gz",
+            "label": "labels/FLARE23_1544_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1012.nii.gz",
+            "label": "labels/FLARE23_1012_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0225.nii.gz",
+            "label": "labels/FLARE23_0225_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1011.nii.gz",
+            "label": "labels/FLARE23_1011_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2192.nii.gz",
+            "label": "labels/FLARE23_2192_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0012.nii.gz",
+            "label": "labels/FLARE23_0012_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0378.nii.gz",
+            "label": "labels/FLARE23_0378_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0429.nii.gz",
+            "label": "labels/FLARE23_0429_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1970.nii.gz",
+            "label": "labels/FLARE23_1970_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1652.nii.gz",
+            "label": "labels/FLARE23_1652_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1457.nii.gz",
+            "label": "labels/FLARE23_1457_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0076.nii.gz",
+            "label": "labels/FLARE23_0076_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0954.nii.gz",
+            "label": "labels/FLARE23_0954_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0979.nii.gz",
+            "label": "labels/FLARE23_0979_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0791.nii.gz",
+            "label": "labels/FLARE23_0791_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1792.nii.gz",
+            "label": "labels/FLARE23_1792_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1201.nii.gz",
+            "label": "labels/FLARE23_1201_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0385.nii.gz",
+            "label": "labels/FLARE23_0385_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0723.nii.gz",
+            "label": "labels/FLARE23_0723_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0303.nii.gz",
+            "label": "labels/FLARE23_0303_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1068.nii.gz",
+            "label": "labels/FLARE23_1068_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1387.nii.gz",
+            "label": "labels/FLARE23_1387_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1151.nii.gz",
+            "label": "labels/FLARE23_1151_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1861.nii.gz",
+            "label": "labels/FLARE23_1861_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2027.nii.gz",
+            "label": "labels/FLARE23_2027_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1772.nii.gz",
+            "label": "labels/FLARE23_1772_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0541.nii.gz",
+            "label": "labels/FLARE23_0541_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0763.nii.gz",
+            "label": "labels/FLARE23_0763_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1397.nii.gz",
+            "label": "labels/FLARE23_1397_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1009.nii.gz",
+            "label": "labels/FLARE23_1009_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1597.nii.gz",
+            "label": "labels/FLARE23_1597_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1366.nii.gz",
+            "label": "labels/FLARE23_1366_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2129.nii.gz",
+            "label": "labels/FLARE23_2129_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0858.nii.gz",
+            "label": "labels/FLARE23_0858_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0485.nii.gz",
+            "label": "labels/FLARE23_0485_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1834.nii.gz",
+            "label": "labels/FLARE23_1834_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0993.nii.gz",
+            "label": "labels/FLARE23_0993_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1406.nii.gz",
+            "label": "labels/FLARE23_1406_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1371.nii.gz",
+            "label": "labels/FLARE23_1371_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1266.nii.gz",
+            "label": "labels/FLARE23_1266_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0275.nii.gz",
+            "label": "labels/FLARE23_0275_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1419.nii.gz",
+            "label": "labels/FLARE23_1419_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0204.nii.gz",
+            "label": "labels/FLARE23_0204_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1720.nii.gz",
+            "label": "labels/FLARE23_1720_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1811.nii.gz",
+            "label": "labels/FLARE23_1811_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1355.nii.gz",
+            "label": "labels/FLARE23_1355_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0455.nii.gz",
+            "label": "labels/FLARE23_0455_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1736.nii.gz",
+            "label": "labels/FLARE23_1736_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0824.nii.gz",
+            "label": "labels/FLARE23_0824_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1271.nii.gz",
+            "label": "labels/FLARE23_1271_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2025.nii.gz",
+            "label": "labels/FLARE23_2025_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0498.nii.gz",
+            "label": "labels/FLARE23_0498_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0970.nii.gz",
+            "label": "labels/FLARE23_0970_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0681.nii.gz",
+            "label": "labels/FLARE23_0681_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2164.nii.gz",
+            "label": "labels/FLARE23_2164_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1442.nii.gz",
+            "label": "labels/FLARE23_1442_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0335.nii.gz",
+            "label": "labels/FLARE23_0335_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2155.nii.gz",
+            "label": "labels/FLARE23_2155_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1551.nii.gz",
+            "label": "labels/FLARE23_1551_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0690.nii.gz",
+            "label": "labels/FLARE23_0690_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0110.nii.gz",
+            "label": "labels/FLARE23_0110_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0704.nii.gz",
+            "label": "labels/FLARE23_0704_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0669.nii.gz",
+            "label": "labels/FLARE23_0669_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1128.nii.gz",
+            "label": "labels/FLARE23_1128_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0599.nii.gz",
+            "label": "labels/FLARE23_0599_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0292.nii.gz",
+            "label": "labels/FLARE23_0292_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0982.nii.gz",
+            "label": "labels/FLARE23_0982_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1719.nii.gz",
+            "label": "labels/FLARE23_1719_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2077.nii.gz",
+            "label": "labels/FLARE23_2077_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1528.nii.gz",
+            "label": "labels/FLARE23_1528_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1763.nii.gz",
+            "label": "labels/FLARE23_1763_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1269.nii.gz",
+            "label": "labels/FLARE23_1269_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0344.nii.gz",
+            "label": "labels/FLARE23_0344_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0142.nii.gz",
+            "label": "labels/FLARE23_0142_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2128.nii.gz",
+            "label": "labels/FLARE23_2128_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1183.nii.gz",
+            "label": "labels/FLARE23_1183_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1715.nii.gz",
+            "label": "labels/FLARE23_1715_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0095.nii.gz",
+            "label": "labels/FLARE23_0095_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0721.nii.gz",
+            "label": "labels/FLARE23_0721_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2143.nii.gz",
+            "label": "labels/FLARE23_2143_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0610.nii.gz",
+            "label": "labels/FLARE23_0610_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0032.nii.gz",
+            "label": "labels/FLARE23_0032_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1885.nii.gz",
+            "label": "labels/FLARE23_1885_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2168.nii.gz",
+            "label": "labels/FLARE23_2168_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0936.nii.gz",
+            "label": "labels/FLARE23_0936_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0899.nii.gz",
+            "label": "labels/FLARE23_0899_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1484.nii.gz",
+            "label": "labels/FLARE23_1484_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1335.nii.gz",
+            "label": "labels/FLARE23_1335_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0828.nii.gz",
+            "label": "labels/FLARE23_0828_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1176.nii.gz",
+            "label": "labels/FLARE23_1176_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1362.nii.gz",
+            "label": "labels/FLARE23_1362_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0942.nii.gz",
+            "label": "labels/FLARE23_0942_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0050.nii.gz",
+            "label": "labels/FLARE23_0050_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0823.nii.gz",
+            "label": "labels/FLARE23_0823_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0625.nii.gz",
+            "label": "labels/FLARE23_0625_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1211.nii.gz",
+            "label": "labels/FLARE23_1211_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1376.nii.gz",
+            "label": "labels/FLARE23_1376_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0201.nii.gz",
+            "label": "labels/FLARE23_0201_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0837.nii.gz",
+            "label": "labels/FLARE23_0837_seg.nii.gz"
+        }
+    ],
+    "test": [
+        {
+            "image": "images/FLARE23_2138.nii.gz",
+            "label": "labels/FLARE23_2138_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1491.nii.gz",
+            "label": "labels/FLARE23_1491_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0399.nii.gz",
+            "label": "labels/FLARE23_0399_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1712.nii.gz",
+            "label": "labels/FLARE23_1712_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0675.nii.gz",
+            "label": "labels/FLARE23_0675_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1869.nii.gz",
+            "label": "labels/FLARE23_1869_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1296.nii.gz",
+            "label": "labels/FLARE23_1296_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0114.nii.gz",
+            "label": "labels/FLARE23_0114_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0556.nii.gz",
+            "label": "labels/FLARE23_0556_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0980.nii.gz",
+            "label": "labels/FLARE23_0980_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2094.nii.gz",
+            "label": "labels/FLARE23_2094_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0552.nii.gz",
+            "label": "labels/FLARE23_0552_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1986.nii.gz",
+            "label": "labels/FLARE23_1986_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0339.nii.gz",
+            "label": "labels/FLARE23_0339_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0931.nii.gz",
+            "label": "labels/FLARE23_0931_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1985.nii.gz",
+            "label": "labels/FLARE23_1985_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0900.nii.gz",
+            "label": "labels/FLARE23_0900_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0897.nii.gz",
+            "label": "labels/FLARE23_0897_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_0072.nii.gz",
+            "label": "labels/FLARE23_0072_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1142.nii.gz",
+            "label": "labels/FLARE23_1142_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_2188.nii.gz",
+            "label": "labels/FLARE23_2188_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1766.nii.gz",
+            "label": "labels/FLARE23_1766_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1098.nii.gz",
+            "label": "labels/FLARE23_1098_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1015.nii.gz",
+            "label": "labels/FLARE23_1015_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1510.nii.gz",
+            "label": "labels/FLARE23_1510_seg.nii.gz"
+        },
+        {
+            "image": "images/FLARE23_1032.nii.gz",
+            "label": "labels/FLARE23_1032_seg.nii.gz"
+        }
+    ]
+}

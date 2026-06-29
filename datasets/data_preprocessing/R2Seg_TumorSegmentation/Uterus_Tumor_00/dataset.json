@@ -1,0 +1,1222 @@
+{
+    "site": "uterus",
+    "description": "uterine tumor segmentation",
+    "DOI": "10.6084/m9.figshare.23541312.v3",
+    "licence": "CC-BY-SA 4.0",
+    "release": "3.0 18/01/2024",
+    "tensorImageSize": "3D",
+    "modality": {
+        "1": "MR"
+    },
+    "labels": {
+        "0": "background",
+        "1": "uterine wall",
+        "2": "uterine cavity",
+        "3": "tumor",
+        "4": "nabothian cyst"
+    },
+    "train": [
+        {
+            "image": "images/UMD_221129_014_t2.nii.gz",
+            "label": "labels/UMD_221129_014_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_054_t2.nii.gz",
+            "label": "labels/UMD_221129_054_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_136_t2.nii.gz",
+            "label": "labels/UMD_221129_136_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_131_t2.nii.gz",
+            "label": "labels/UMD_221129_131_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_259_t2.nii.gz",
+            "label": "labels/UMD_221129_259_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_234_t2.nii.gz",
+            "label": "labels/UMD_221129_234_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_265_t2.nii.gz",
+            "label": "labels/UMD_221129_265_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_137_t2.nii.gz",
+            "label": "labels/UMD_221129_137_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_108_t2.nii.gz",
+            "label": "labels/UMD_221129_108_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_257_t2.nii.gz",
+            "label": "labels/UMD_221129_257_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_216_t2.nii.gz",
+            "label": "labels/UMD_221129_216_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_281_t2.nii.gz",
+            "label": "labels/UMD_221129_281_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_128_t2.nii.gz",
+            "label": "labels/UMD_221129_128_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_005_t2.nii.gz",
+            "label": "labels/UMD_221129_005_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_206_t2.nii.gz",
+            "label": "labels/UMD_221129_206_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_232_t2.nii.gz",
+            "label": "labels/UMD_221129_232_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_010_t2.nii.gz",
+            "label": "labels/UMD_221129_010_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_300_t2.nii.gz",
+            "label": "labels/UMD_221129_300_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_060_t2.nii.gz",
+            "label": "labels/UMD_221129_060_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_079_t2.nii.gz",
+            "label": "labels/UMD_221129_079_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_016_t2.nii.gz",
+            "label": "labels/UMD_221129_016_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_043_t2.nii.gz",
+            "label": "labels/UMD_221129_043_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_294_t2.nii.gz",
+            "label": "labels/UMD_221129_294_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_002_t2.nii.gz",
+            "label": "labels/UMD_221129_002_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_161_t2.nii.gz",
+            "label": "labels/UMD_221129_161_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_224_t2.nii.gz",
+            "label": "labels/UMD_221129_224_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_220_t2.nii.gz",
+            "label": "labels/UMD_221129_220_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_030_t2.nii.gz",
+            "label": "labels/UMD_221129_030_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_196_t2.nii.gz",
+            "label": "labels/UMD_221129_196_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_057_t2.nii.gz",
+            "label": "labels/UMD_221129_057_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_025_t2.nii.gz",
+            "label": "labels/UMD_221129_025_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_099_t2.nii.gz",
+            "label": "labels/UMD_221129_099_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_101_t2.nii.gz",
+            "label": "labels/UMD_221129_101_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_153_t2.nii.gz",
+            "label": "labels/UMD_221129_153_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_180_t2.nii.gz",
+            "label": "labels/UMD_221129_180_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_200_t2.nii.gz",
+            "label": "labels/UMD_221129_200_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_287_t2.nii.gz",
+            "label": "labels/UMD_221129_287_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_222_t2.nii.gz",
+            "label": "labels/UMD_221129_222_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_123_t2.nii.gz",
+            "label": "labels/UMD_221129_123_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_179_t2.nii.gz",
+            "label": "labels/UMD_221129_179_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_078_t2.nii.gz",
+            "label": "labels/UMD_221129_078_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_276_t2.nii.gz",
+            "label": "labels/UMD_221129_276_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_245_t2.nii.gz",
+            "label": "labels/UMD_221129_245_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_160_t2.nii.gz",
+            "label": "labels/UMD_221129_160_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_046_t2.nii.gz",
+            "label": "labels/UMD_221129_046_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_203_t2.nii.gz",
+            "label": "labels/UMD_221129_203_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_037_t2.nii.gz",
+            "label": "labels/UMD_221129_037_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_195_t2.nii.gz",
+            "label": "labels/UMD_221129_195_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_083_t2.nii.gz",
+            "label": "labels/UMD_221129_083_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_098_t2.nii.gz",
+            "label": "labels/UMD_221129_098_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_111_t2.nii.gz",
+            "label": "labels/UMD_221129_111_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_270_t2.nii.gz",
+            "label": "labels/UMD_221129_270_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_093_t2.nii.gz",
+            "label": "labels/UMD_221129_093_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_075_t2.nii.gz",
+            "label": "labels/UMD_221129_075_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_159_t2.nii.gz",
+            "label": "labels/UMD_221129_159_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_189_t2.nii.gz",
+            "label": "labels/UMD_221129_189_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_074_t2.nii.gz",
+            "label": "labels/UMD_221129_074_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_258_t2.nii.gz",
+            "label": "labels/UMD_221129_258_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_213_t2.nii.gz",
+            "label": "labels/UMD_221129_213_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_271_t2.nii.gz",
+            "label": "labels/UMD_221129_271_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_133_t2.nii.gz",
+            "label": "labels/UMD_221129_133_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_106_t2.nii.gz",
+            "label": "labels/UMD_221129_106_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_064_t2.nii.gz",
+            "label": "labels/UMD_221129_064_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_215_t2.nii.gz",
+            "label": "labels/UMD_221129_215_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_194_t2.nii.gz",
+            "label": "labels/UMD_221129_194_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_139_t2.nii.gz",
+            "label": "labels/UMD_221129_139_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_168_t2.nii.gz",
+            "label": "labels/UMD_221129_168_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_012_t2.nii.gz",
+            "label": "labels/UMD_221129_012_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_069_t2.nii.gz",
+            "label": "labels/UMD_221129_069_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_176_t2.nii.gz",
+            "label": "labels/UMD_221129_176_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_158_t2.nii.gz",
+            "label": "labels/UMD_221129_158_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_154_t2.nii.gz",
+            "label": "labels/UMD_221129_154_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_192_t2.nii.gz",
+            "label": "labels/UMD_221129_192_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_121_t2.nii.gz",
+            "label": "labels/UMD_221129_121_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_127_t2.nii.gz",
+            "label": "labels/UMD_221129_127_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_240_t2.nii.gz",
+            "label": "labels/UMD_221129_240_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_068_t2.nii.gz",
+            "label": "labels/UMD_221129_068_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_086_t2.nii.gz",
+            "label": "labels/UMD_221129_086_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_073_t2.nii.gz",
+            "label": "labels/UMD_221129_073_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_126_t2.nii.gz",
+            "label": "labels/UMD_221129_126_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_028_t2.nii.gz",
+            "label": "labels/UMD_221129_028_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_181_t2.nii.gz",
+            "label": "labels/UMD_221129_181_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_256_t2.nii.gz",
+            "label": "labels/UMD_221129_256_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_227_t2.nii.gz",
+            "label": "labels/UMD_221129_227_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_049_t2.nii.gz",
+            "label": "labels/UMD_221129_049_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_268_t2.nii.gz",
+            "label": "labels/UMD_221129_268_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_290_t2.nii.gz",
+            "label": "labels/UMD_221129_290_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_031_t2.nii.gz",
+            "label": "labels/UMD_221129_031_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_142_t2.nii.gz",
+            "label": "labels/UMD_221129_142_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_296_t2.nii.gz",
+            "label": "labels/UMD_221129_296_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_017_t2.nii.gz",
+            "label": "labels/UMD_221129_017_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_100_t2.nii.gz",
+            "label": "labels/UMD_221129_100_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_097_t2.nii.gz",
+            "label": "labels/UMD_221129_097_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_125_t2.nii.gz",
+            "label": "labels/UMD_221129_125_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_273_t2.nii.gz",
+            "label": "labels/UMD_221129_273_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_006_t2.nii.gz",
+            "label": "labels/UMD_221129_006_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_241_t2.nii.gz",
+            "label": "labels/UMD_221129_241_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_040_t2.nii.gz",
+            "label": "labels/UMD_221129_040_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_182_t2.nii.gz",
+            "label": "labels/UMD_221129_182_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_088_t2.nii.gz",
+            "label": "labels/UMD_221129_088_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_092_t2.nii.gz",
+            "label": "labels/UMD_221129_092_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_280_t2.nii.gz",
+            "label": "labels/UMD_221129_280_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_162_t2.nii.gz",
+            "label": "labels/UMD_221129_162_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_134_t2.nii.gz",
+            "label": "labels/UMD_221129_134_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_260_t2.nii.gz",
+            "label": "labels/UMD_221129_260_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_205_t2.nii.gz",
+            "label": "labels/UMD_221129_205_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_129_t2.nii.gz",
+            "label": "labels/UMD_221129_129_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_202_t2.nii.gz",
+            "label": "labels/UMD_221129_202_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_048_t2.nii.gz",
+            "label": "labels/UMD_221129_048_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_231_t2.nii.gz",
+            "label": "labels/UMD_221129_231_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_063_t2.nii.gz",
+            "label": "labels/UMD_221129_063_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_050_t2.nii.gz",
+            "label": "labels/UMD_221129_050_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_061_t2.nii.gz",
+            "label": "labels/UMD_221129_061_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_115_t2.nii.gz",
+            "label": "labels/UMD_221129_115_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_242_t2.nii.gz",
+            "label": "labels/UMD_221129_242_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_119_t2.nii.gz",
+            "label": "labels/UMD_221129_119_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_120_t2.nii.gz",
+            "label": "labels/UMD_221129_120_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_291_t2.nii.gz",
+            "label": "labels/UMD_221129_291_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_233_t2.nii.gz",
+            "label": "labels/UMD_221129_233_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_201_t2.nii.gz",
+            "label": "labels/UMD_221129_201_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_266_t2.nii.gz",
+            "label": "labels/UMD_221129_266_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_289_t2.nii.gz",
+            "label": "labels/UMD_221129_289_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_184_t2.nii.gz",
+            "label": "labels/UMD_221129_184_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_095_t2.nii.gz",
+            "label": "labels/UMD_221129_095_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_096_t2.nii.gz",
+            "label": "labels/UMD_221129_096_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_284_t2.nii.gz",
+            "label": "labels/UMD_221129_284_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_183_t2.nii.gz",
+            "label": "labels/UMD_221129_183_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_007_t2.nii.gz",
+            "label": "labels/UMD_221129_007_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_056_t2.nii.gz",
+            "label": "labels/UMD_221129_056_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_221_t2.nii.gz",
+            "label": "labels/UMD_221129_221_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_157_t2.nii.gz",
+            "label": "labels/UMD_221129_157_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_261_t2.nii.gz",
+            "label": "labels/UMD_221129_261_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_248_t2.nii.gz",
+            "label": "labels/UMD_221129_248_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_038_t2.nii.gz",
+            "label": "labels/UMD_221129_038_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_165_t2.nii.gz",
+            "label": "labels/UMD_221129_165_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_144_t2.nii.gz",
+            "label": "labels/UMD_221129_144_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_293_t2.nii.gz",
+            "label": "labels/UMD_221129_293_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_217_t2.nii.gz",
+            "label": "labels/UMD_221129_217_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_003_t2.nii.gz",
+            "label": "labels/UMD_221129_003_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_045_t2.nii.gz",
+            "label": "labels/UMD_221129_045_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_023_t2.nii.gz",
+            "label": "labels/UMD_221129_023_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_110_t2.nii.gz",
+            "label": "labels/UMD_221129_110_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_237_t2.nii.gz",
+            "label": "labels/UMD_221129_237_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_044_t2.nii.gz",
+            "label": "labels/UMD_221129_044_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_252_t2.nii.gz",
+            "label": "labels/UMD_221129_252_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_102_t2.nii.gz",
+            "label": "labels/UMD_221129_102_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_199_t2.nii.gz",
+            "label": "labels/UMD_221129_199_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_105_t2.nii.gz",
+            "label": "labels/UMD_221129_105_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_262_t2.nii.gz",
+            "label": "labels/UMD_221129_262_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_113_t2.nii.gz",
+            "label": "labels/UMD_221129_113_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_177_t2.nii.gz",
+            "label": "labels/UMD_221129_177_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_210_t2.nii.gz",
+            "label": "labels/UMD_221129_210_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_149_t2.nii.gz",
+            "label": "labels/UMD_221129_149_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_019_t2.nii.gz",
+            "label": "labels/UMD_221129_019_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_250_t2.nii.gz",
+            "label": "labels/UMD_221129_250_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_214_t2.nii.gz",
+            "label": "labels/UMD_221129_214_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_147_t2.nii.gz",
+            "label": "labels/UMD_221129_147_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_275_t2.nii.gz",
+            "label": "labels/UMD_221129_275_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_094_t2.nii.gz",
+            "label": "labels/UMD_221129_094_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_155_t2.nii.gz",
+            "label": "labels/UMD_221129_155_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_171_t2.nii.gz",
+            "label": "labels/UMD_221129_171_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_163_t2.nii.gz",
+            "label": "labels/UMD_221129_163_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_263_t2.nii.gz",
+            "label": "labels/UMD_221129_263_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_067_t2.nii.gz",
+            "label": "labels/UMD_221129_067_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_279_t2.nii.gz",
+            "label": "labels/UMD_221129_279_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_193_t2.nii.gz",
+            "label": "labels/UMD_221129_193_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_238_t2.nii.gz",
+            "label": "labels/UMD_221129_238_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_152_t2.nii.gz",
+            "label": "labels/UMD_221129_152_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_059_t2.nii.gz",
+            "label": "labels/UMD_221129_059_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_107_t2.nii.gz",
+            "label": "labels/UMD_221129_107_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_070_t2.nii.gz",
+            "label": "labels/UMD_221129_070_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_001_t2.nii.gz",
+            "label": "labels/UMD_221129_001_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_004_t2.nii.gz",
+            "label": "labels/UMD_221129_004_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_020_t2.nii.gz",
+            "label": "labels/UMD_221129_020_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_208_t2.nii.gz",
+            "label": "labels/UMD_221129_208_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_272_t2.nii.gz",
+            "label": "labels/UMD_221129_272_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_091_t2.nii.gz",
+            "label": "labels/UMD_221129_091_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_118_t2.nii.gz",
+            "label": "labels/UMD_221129_118_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_288_t2.nii.gz",
+            "label": "labels/UMD_221129_288_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_299_t2.nii.gz",
+            "label": "labels/UMD_221129_299_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_036_t2.nii.gz",
+            "label": "labels/UMD_221129_036_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_146_t2.nii.gz",
+            "label": "labels/UMD_221129_146_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_080_t2.nii.gz",
+            "label": "labels/UMD_221129_080_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_047_t2.nii.gz",
+            "label": "labels/UMD_221129_047_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_230_t2.nii.gz",
+            "label": "labels/UMD_221129_230_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_211_t2.nii.gz",
+            "label": "labels/UMD_221129_211_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_084_t2.nii.gz",
+            "label": "labels/UMD_221129_084_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_015_t2.nii.gz",
+            "label": "labels/UMD_221129_015_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_204_t2.nii.gz",
+            "label": "labels/UMD_221129_204_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_223_t2.nii.gz",
+            "label": "labels/UMD_221129_223_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_065_t2.nii.gz",
+            "label": "labels/UMD_221129_065_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_169_t2.nii.gz",
+            "label": "labels/UMD_221129_169_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_269_t2.nii.gz",
+            "label": "labels/UMD_221129_269_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_178_t2.nii.gz",
+            "label": "labels/UMD_221129_178_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_055_t2.nii.gz",
+            "label": "labels/UMD_221129_055_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_187_t2.nii.gz",
+            "label": "labels/UMD_221129_187_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_066_t2.nii.gz",
+            "label": "labels/UMD_221129_066_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_052_t2.nii.gz",
+            "label": "labels/UMD_221129_052_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_175_t2.nii.gz",
+            "label": "labels/UMD_221129_175_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_267_t2.nii.gz",
+            "label": "labels/UMD_221129_267_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_082_t2.nii.gz",
+            "label": "labels/UMD_221129_082_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_186_t2.nii.gz",
+            "label": "labels/UMD_221129_186_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_173_t2.nii.gz",
+            "label": "labels/UMD_221129_173_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_274_t2.nii.gz",
+            "label": "labels/UMD_221129_274_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_076_t2.nii.gz",
+            "label": "labels/UMD_221129_076_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_150_t2.nii.gz",
+            "label": "labels/UMD_221129_150_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_062_t2.nii.gz",
+            "label": "labels/UMD_221129_062_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_008_t2.nii.gz",
+            "label": "labels/UMD_221129_008_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_072_t2.nii.gz",
+            "label": "labels/UMD_221129_072_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_255_t2.nii.gz",
+            "label": "labels/UMD_221129_255_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_198_t2.nii.gz",
+            "label": "labels/UMD_221129_198_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_051_t2.nii.gz",
+            "label": "labels/UMD_221129_051_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_251_t2.nii.gz",
+            "label": "labels/UMD_221129_251_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_264_t2.nii.gz",
+            "label": "labels/UMD_221129_264_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_277_t2.nii.gz",
+            "label": "labels/UMD_221129_277_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_174_t2.nii.gz",
+            "label": "labels/UMD_221129_174_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_089_t2.nii.gz",
+            "label": "labels/UMD_221129_089_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_071_t2.nii.gz",
+            "label": "labels/UMD_221129_071_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_243_t2.nii.gz",
+            "label": "labels/UMD_221129_243_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_013_t2.nii.gz",
+            "label": "labels/UMD_221129_013_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_058_t2.nii.gz",
+            "label": "labels/UMD_221129_058_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_283_t2.nii.gz",
+            "label": "labels/UMD_221129_283_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_191_t2.nii.gz",
+            "label": "labels/UMD_221129_191_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_112_t2.nii.gz",
+            "label": "labels/UMD_221129_112_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_132_t2.nii.gz",
+            "label": "labels/UMD_221129_132_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_087_t2.nii.gz",
+            "label": "labels/UMD_221129_087_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_219_t2.nii.gz",
+            "label": "labels/UMD_221129_219_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_298_t2.nii.gz",
+            "label": "labels/UMD_221129_298_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_085_t2.nii.gz",
+            "label": "labels/UMD_221129_085_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_032_t2.nii.gz",
+            "label": "labels/UMD_221129_032_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_145_t2.nii.gz",
+            "label": "labels/UMD_221129_145_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_117_t2.nii.gz",
+            "label": "labels/UMD_221129_117_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_077_t2.nii.gz",
+            "label": "labels/UMD_221129_077_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_021_t2.nii.gz",
+            "label": "labels/UMD_221129_021_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_185_t2.nii.gz",
+            "label": "labels/UMD_221129_185_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_167_t2.nii.gz",
+            "label": "labels/UMD_221129_167_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_024_t2.nii.gz",
+            "label": "labels/UMD_221129_024_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_041_t2.nii.gz",
+            "label": "labels/UMD_221129_041_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_253_t2.nii.gz",
+            "label": "labels/UMD_221129_253_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_138_t2.nii.gz",
+            "label": "labels/UMD_221129_138_t2_seg.nii.gz"
+        }
+    ],
+    "test": [
+        {
+            "image": "images/UMD_221129_109_t2.nii.gz",
+            "label": "labels/UMD_221129_109_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_166_t2.nii.gz",
+            "label": "labels/UMD_221129_166_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_011_t2.nii.gz",
+            "label": "labels/UMD_221129_011_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_141_t2.nii.gz",
+            "label": "labels/UMD_221129_141_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_143_t2.nii.gz",
+            "label": "labels/UMD_221129_143_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_172_t2.nii.gz",
+            "label": "labels/UMD_221129_172_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_026_t2.nii.gz",
+            "label": "labels/UMD_221129_026_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_244_t2.nii.gz",
+            "label": "labels/UMD_221129_244_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_188_t2.nii.gz",
+            "label": "labels/UMD_221129_188_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_235_t2.nii.gz",
+            "label": "labels/UMD_221129_235_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_130_t2.nii.gz",
+            "label": "labels/UMD_221129_130_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_278_t2.nii.gz",
+            "label": "labels/UMD_221129_278_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_170_t2.nii.gz",
+            "label": "labels/UMD_221129_170_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_114_t2.nii.gz",
+            "label": "labels/UMD_221129_114_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_033_t2.nii.gz",
+            "label": "labels/UMD_221129_033_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_164_t2.nii.gz",
+            "label": "labels/UMD_221129_164_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_148_t2.nii.gz",
+            "label": "labels/UMD_221129_148_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_246_t2.nii.gz",
+            "label": "labels/UMD_221129_246_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_053_t2.nii.gz",
+            "label": "labels/UMD_221129_053_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_225_t2.nii.gz",
+            "label": "labels/UMD_221129_225_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_218_t2.nii.gz",
+            "label": "labels/UMD_221129_218_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_034_t2.nii.gz",
+            "label": "labels/UMD_221129_034_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_297_t2.nii.gz",
+            "label": "labels/UMD_221129_297_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_151_t2.nii.gz",
+            "label": "labels/UMD_221129_151_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_022_t2.nii.gz",
+            "label": "labels/UMD_221129_022_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_209_t2.nii.gz",
+            "label": "labels/UMD_221129_209_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_029_t2.nii.gz",
+            "label": "labels/UMD_221129_029_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_207_t2.nii.gz",
+            "label": "labels/UMD_221129_207_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_295_t2.nii.gz",
+            "label": "labels/UMD_221129_295_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_286_t2.nii.gz",
+            "label": "labels/UMD_221129_286_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_236_t2.nii.gz",
+            "label": "labels/UMD_221129_236_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_042_t2.nii.gz",
+            "label": "labels/UMD_221129_042_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_135_t2.nii.gz",
+            "label": "labels/UMD_221129_135_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_292_t2.nii.gz",
+            "label": "labels/UMD_221129_292_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_156_t2.nii.gz",
+            "label": "labels/UMD_221129_156_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_104_t2.nii.gz",
+            "label": "labels/UMD_221129_104_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_039_t2.nii.gz",
+            "label": "labels/UMD_221129_039_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_027_t2.nii.gz",
+            "label": "labels/UMD_221129_027_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_239_t2.nii.gz",
+            "label": "labels/UMD_221129_239_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_229_t2.nii.gz",
+            "label": "labels/UMD_221129_229_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_212_t2.nii.gz",
+            "label": "labels/UMD_221129_212_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_226_t2.nii.gz",
+            "label": "labels/UMD_221129_226_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_035_t2.nii.gz",
+            "label": "labels/UMD_221129_035_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_254_t2.nii.gz",
+            "label": "labels/UMD_221129_254_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_090_t2.nii.gz",
+            "label": "labels/UMD_221129_090_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_247_t2.nii.gz",
+            "label": "labels/UMD_221129_247_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_285_t2.nii.gz",
+            "label": "labels/UMD_221129_285_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_122_t2.nii.gz",
+            "label": "labels/UMD_221129_122_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_018_t2.nii.gz",
+            "label": "labels/UMD_221129_018_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_197_t2.nii.gz",
+            "label": "labels/UMD_221129_197_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_249_t2.nii.gz",
+            "label": "labels/UMD_221129_249_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_228_t2.nii.gz",
+            "label": "labels/UMD_221129_228_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_009_t2.nii.gz",
+            "label": "labels/UMD_221129_009_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_103_t2.nii.gz",
+            "label": "labels/UMD_221129_103_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_081_t2.nii.gz",
+            "label": "labels/UMD_221129_081_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_190_t2.nii.gz",
+            "label": "labels/UMD_221129_190_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_116_t2.nii.gz",
+            "label": "labels/UMD_221129_116_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_140_t2.nii.gz",
+            "label": "labels/UMD_221129_140_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_124_t2.nii.gz",
+            "label": "labels/UMD_221129_124_t2_seg.nii.gz"
+        },
+        {
+            "image": "images/UMD_221129_282_t2.nii.gz",
+            "label": "labels/UMD_221129_282_t2_seg.nii.gz"
+        }
+    ]
+}

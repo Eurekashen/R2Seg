@@ -1,0 +1,1961 @@
+{
+    "site": "kidney",
+    "description": "kidney tumor segmentation",
+    "DOI": "10.1016/j.media.2020.101821",
+    "licence": "CC-BY-SA 4.0",
+    "release": "1.0 14/04/2023",
+    "tensorImageSize": "3D",
+    "modality": {
+        "0": "CT"
+    },
+    "labels": {
+        "0": "background",
+        "1": "kidney",
+        "2": "cyst",
+        "3": "tumor"
+    },
+    "train": [
+        {
+            "image": "images/case_00426.nii.gz",
+            "label": "labels/case_00426_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00179.nii.gz",
+            "label": "labels/case_00179_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00045.nii.gz",
+            "label": "labels/case_00045_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00026.nii.gz",
+            "label": "labels/case_00026_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00069.nii.gz",
+            "label": "labels/case_00069_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00552.nii.gz",
+            "label": "labels/case_00552_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00470.nii.gz",
+            "label": "labels/case_00470_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00241.nii.gz",
+            "label": "labels/case_00241_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00547.nii.gz",
+            "label": "labels/case_00547_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00460.nii.gz",
+            "label": "labels/case_00460_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00201.nii.gz",
+            "label": "labels/case_00201_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00477.nii.gz",
+            "label": "labels/case_00477_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00268.nii.gz",
+            "label": "labels/case_00268_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00514.nii.gz",
+            "label": "labels/case_00514_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00058.nii.gz",
+            "label": "labels/case_00058_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00231.nii.gz",
+            "label": "labels/case_00231_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00095.nii.gz",
+            "label": "labels/case_00095_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00084.nii.gz",
+            "label": "labels/case_00084_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00282.nii.gz",
+            "label": "labels/case_00282_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00242.nii.gz",
+            "label": "labels/case_00242_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00031.nii.gz",
+            "label": "labels/case_00031_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00537.nii.gz",
+            "label": "labels/case_00537_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00270.nii.gz",
+            "label": "labels/case_00270_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00111.nii.gz",
+            "label": "labels/case_00111_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00192.nii.gz",
+            "label": "labels/case_00192_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00495.nii.gz",
+            "label": "labels/case_00495_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00260.nii.gz",
+            "label": "labels/case_00260_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00221.nii.gz",
+            "label": "labels/case_00221_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00479.nii.gz",
+            "label": "labels/case_00479_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00265.nii.gz",
+            "label": "labels/case_00265_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00525.nii.gz",
+            "label": "labels/case_00525_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00002.nii.gz",
+            "label": "labels/case_00002_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00166.nii.gz",
+            "label": "labels/case_00166_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00087.nii.gz",
+            "label": "labels/case_00087_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00167.nii.gz",
+            "label": "labels/case_00167_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00043.nii.gz",
+            "label": "labels/case_00043_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00168.nii.gz",
+            "label": "labels/case_00168_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00142.nii.gz",
+            "label": "labels/case_00142_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00462.nii.gz",
+            "label": "labels/case_00462_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00018.nii.gz",
+            "label": "labels/case_00018_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00044.nii.gz",
+            "label": "labels/case_00044_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00205.nii.gz",
+            "label": "labels/case_00205_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00456.nii.gz",
+            "label": "labels/case_00456_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00286.nii.gz",
+            "label": "labels/case_00286_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00294.nii.gz",
+            "label": "labels/case_00294_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00435.nii.gz",
+            "label": "labels/case_00435_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00051.nii.gz",
+            "label": "labels/case_00051_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00523.nii.gz",
+            "label": "labels/case_00523_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00191.nii.gz",
+            "label": "labels/case_00191_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00144.nii.gz",
+            "label": "labels/case_00144_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00123.nii.gz",
+            "label": "labels/case_00123_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00553.nii.gz",
+            "label": "labels/case_00553_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00100.nii.gz",
+            "label": "labels/case_00100_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00049.nii.gz",
+            "label": "labels/case_00049_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00579.nii.gz",
+            "label": "labels/case_00579_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00487.nii.gz",
+            "label": "labels/case_00487_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00086.nii.gz",
+            "label": "labels/case_00086_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00440.nii.gz",
+            "label": "labels/case_00440_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00287.nii.gz",
+            "label": "labels/case_00287_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00532.nii.gz",
+            "label": "labels/case_00532_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00104.nii.gz",
+            "label": "labels/case_00104_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00222.nii.gz",
+            "label": "labels/case_00222_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00098.nii.gz",
+            "label": "labels/case_00098_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00275.nii.gz",
+            "label": "labels/case_00275_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00452.nii.gz",
+            "label": "labels/case_00452_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00248.nii.gz",
+            "label": "labels/case_00248_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00516.nii.gz",
+            "label": "labels/case_00516_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00090.nii.gz",
+            "label": "labels/case_00090_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00014.nii.gz",
+            "label": "labels/case_00014_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00216.nii.gz",
+            "label": "labels/case_00216_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00458.nii.gz",
+            "label": "labels/case_00458_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00250.nii.gz",
+            "label": "labels/case_00250_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00427.nii.gz",
+            "label": "labels/case_00427_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00226.nii.gz",
+            "label": "labels/case_00226_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00559.nii.gz",
+            "label": "labels/case_00559_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00081.nii.gz",
+            "label": "labels/case_00081_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00442.nii.gz",
+            "label": "labels/case_00442_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00521.nii.gz",
+            "label": "labels/case_00521_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00039.nii.gz",
+            "label": "labels/case_00039_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00299.nii.gz",
+            "label": "labels/case_00299_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00016.nii.gz",
+            "label": "labels/case_00016_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00203.nii.gz",
+            "label": "labels/case_00203_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00202.nii.gz",
+            "label": "labels/case_00202_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00527.nii.gz",
+            "label": "labels/case_00527_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00526.nii.gz",
+            "label": "labels/case_00526_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00478.nii.gz",
+            "label": "labels/case_00478_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00163.nii.gz",
+            "label": "labels/case_00163_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00536.nii.gz",
+            "label": "labels/case_00536_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00518.nii.gz",
+            "label": "labels/case_00518_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00209.nii.gz",
+            "label": "labels/case_00209_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00115.nii.gz",
+            "label": "labels/case_00115_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00431.nii.gz",
+            "label": "labels/case_00431_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00186.nii.gz",
+            "label": "labels/case_00186_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00488.nii.gz",
+            "label": "labels/case_00488_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00580.nii.gz",
+            "label": "labels/case_00580_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00106.nii.gz",
+            "label": "labels/case_00106_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00160.nii.gz",
+            "label": "labels/case_00160_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00030.nii.gz",
+            "label": "labels/case_00030_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00101.nii.gz",
+            "label": "labels/case_00101_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00497.nii.gz",
+            "label": "labels/case_00497_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00418.nii.gz",
+            "label": "labels/case_00418_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00451.nii.gz",
+            "label": "labels/case_00451_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00510.nii.gz",
+            "label": "labels/case_00510_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00545.nii.gz",
+            "label": "labels/case_00545_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00257.nii.gz",
+            "label": "labels/case_00257_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00134.nii.gz",
+            "label": "labels/case_00134_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00491.nii.gz",
+            "label": "labels/case_00491_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00036.nii.gz",
+            "label": "labels/case_00036_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00407.nii.gz",
+            "label": "labels/case_00407_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00584.nii.gz",
+            "label": "labels/case_00584_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00289.nii.gz",
+            "label": "labels/case_00289_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00445.nii.gz",
+            "label": "labels/case_00445_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00234.nii.gz",
+            "label": "labels/case_00234_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00566.nii.gz",
+            "label": "labels/case_00566_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00439.nii.gz",
+            "label": "labels/case_00439_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00421.nii.gz",
+            "label": "labels/case_00421_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00127.nii.gz",
+            "label": "labels/case_00127_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00463.nii.gz",
+            "label": "labels/case_00463_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00154.nii.gz",
+            "label": "labels/case_00154_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00297.nii.gz",
+            "label": "labels/case_00297_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00577.nii.gz",
+            "label": "labels/case_00577_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00454.nii.gz",
+            "label": "labels/case_00454_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00281.nii.gz",
+            "label": "labels/case_00281_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00140.nii.gz",
+            "label": "labels/case_00140_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00534.nii.gz",
+            "label": "labels/case_00534_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00128.nii.gz",
+            "label": "labels/case_00128_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00482.nii.gz",
+            "label": "labels/case_00482_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00060.nii.gz",
+            "label": "labels/case_00060_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00533.nii.gz",
+            "label": "labels/case_00533_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00162.nii.gz",
+            "label": "labels/case_00162_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00446.nii.gz",
+            "label": "labels/case_00446_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00048.nii.gz",
+            "label": "labels/case_00048_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00485.nii.gz",
+            "label": "labels/case_00485_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00172.nii.gz",
+            "label": "labels/case_00172_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00406.nii.gz",
+            "label": "labels/case_00406_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00276.nii.gz",
+            "label": "labels/case_00276_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00193.nii.gz",
+            "label": "labels/case_00193_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00029.nii.gz",
+            "label": "labels/case_00029_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00007.nii.gz",
+            "label": "labels/case_00007_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00147.nii.gz",
+            "label": "labels/case_00147_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00503.nii.gz",
+            "label": "labels/case_00503_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00581.nii.gz",
+            "label": "labels/case_00581_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00561.nii.gz",
+            "label": "labels/case_00561_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00411.nii.gz",
+            "label": "labels/case_00411_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00290.nii.gz",
+            "label": "labels/case_00290_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00500.nii.gz",
+            "label": "labels/case_00500_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00143.nii.gz",
+            "label": "labels/case_00143_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00204.nii.gz",
+            "label": "labels/case_00204_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00529.nii.gz",
+            "label": "labels/case_00529_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00188.nii.gz",
+            "label": "labels/case_00188_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00511.nii.gz",
+            "label": "labels/case_00511_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00409.nii.gz",
+            "label": "labels/case_00409_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00298.nii.gz",
+            "label": "labels/case_00298_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00574.nii.gz",
+            "label": "labels/case_00574_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00079.nii.gz",
+            "label": "labels/case_00079_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00252.nii.gz",
+            "label": "labels/case_00252_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00255.nii.gz",
+            "label": "labels/case_00255_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00524.nii.gz",
+            "label": "labels/case_00524_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00422.nii.gz",
+            "label": "labels/case_00422_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00551.nii.gz",
+            "label": "labels/case_00551_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00194.nii.gz",
+            "label": "labels/case_00194_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00541.nii.gz",
+            "label": "labels/case_00541_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00400.nii.gz",
+            "label": "labels/case_00400_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00238.nii.gz",
+            "label": "labels/case_00238_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00131.nii.gz",
+            "label": "labels/case_00131_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00178.nii.gz",
+            "label": "labels/case_00178_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00121.nii.gz",
+            "label": "labels/case_00121_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00417.nii.gz",
+            "label": "labels/case_00417_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00587.nii.gz",
+            "label": "labels/case_00587_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00000.nii.gz",
+            "label": "labels/case_00000_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00437.nii.gz",
+            "label": "labels/case_00437_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00283.nii.gz",
+            "label": "labels/case_00283_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00562.nii.gz",
+            "label": "labels/case_00562_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00219.nii.gz",
+            "label": "labels/case_00219_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00033.nii.gz",
+            "label": "labels/case_00033_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00554.nii.gz",
+            "label": "labels/case_00554_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00158.nii.gz",
+            "label": "labels/case_00158_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00296.nii.gz",
+            "label": "labels/case_00296_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00136.nii.gz",
+            "label": "labels/case_00136_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00519.nii.gz",
+            "label": "labels/case_00519_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00113.nii.gz",
+            "label": "labels/case_00113_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00531.nii.gz",
+            "label": "labels/case_00531_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00021.nii.gz",
+            "label": "labels/case_00021_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00247.nii.gz",
+            "label": "labels/case_00247_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00402.nii.gz",
+            "label": "labels/case_00402_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00072.nii.gz",
+            "label": "labels/case_00072_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00404.nii.gz",
+            "label": "labels/case_00404_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00003.nii.gz",
+            "label": "labels/case_00003_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00141.nii.gz",
+            "label": "labels/case_00141_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00145.nii.gz",
+            "label": "labels/case_00145_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00443.nii.gz",
+            "label": "labels/case_00443_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00492.nii.gz",
+            "label": "labels/case_00492_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00001.nii.gz",
+            "label": "labels/case_00001_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00494.nii.gz",
+            "label": "labels/case_00494_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00277.nii.gz",
+            "label": "labels/case_00277_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00243.nii.gz",
+            "label": "labels/case_00243_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00118.nii.gz",
+            "label": "labels/case_00118_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00412.nii.gz",
+            "label": "labels/case_00412_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00476.nii.gz",
+            "label": "labels/case_00476_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00225.nii.gz",
+            "label": "labels/case_00225_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00266.nii.gz",
+            "label": "labels/case_00266_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00568.nii.gz",
+            "label": "labels/case_00568_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00498.nii.gz",
+            "label": "labels/case_00498_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00174.nii.gz",
+            "label": "labels/case_00174_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00177.nii.gz",
+            "label": "labels/case_00177_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00269.nii.gz",
+            "label": "labels/case_00269_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00571.nii.gz",
+            "label": "labels/case_00571_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00218.nii.gz",
+            "label": "labels/case_00218_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00469.nii.gz",
+            "label": "labels/case_00469_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00052.nii.gz",
+            "label": "labels/case_00052_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00005.nii.gz",
+            "label": "labels/case_00005_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00578.nii.gz",
+            "label": "labels/case_00578_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00473.nii.gz",
+            "label": "labels/case_00473_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00540.nii.gz",
+            "label": "labels/case_00540_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00569.nii.gz",
+            "label": "labels/case_00569_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00564.nii.gz",
+            "label": "labels/case_00564_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00436.nii.gz",
+            "label": "labels/case_00436_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00254.nii.gz",
+            "label": "labels/case_00254_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00543.nii.gz",
+            "label": "labels/case_00543_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00448.nii.gz",
+            "label": "labels/case_00448_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00107.nii.gz",
+            "label": "labels/case_00107_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00428.nii.gz",
+            "label": "labels/case_00428_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00050.nii.gz",
+            "label": "labels/case_00050_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00583.nii.gz",
+            "label": "labels/case_00583_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00042.nii.gz",
+            "label": "labels/case_00042_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00082.nii.gz",
+            "label": "labels/case_00082_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00520.nii.gz",
+            "label": "labels/case_00520_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00272.nii.gz",
+            "label": "labels/case_00272_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00064.nii.gz",
+            "label": "labels/case_00064_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00548.nii.gz",
+            "label": "labels/case_00548_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00475.nii.gz",
+            "label": "labels/case_00475_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00062.nii.gz",
+            "label": "labels/case_00062_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00073.nii.gz",
+            "label": "labels/case_00073_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00235.nii.gz",
+            "label": "labels/case_00235_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00546.nii.gz",
+            "label": "labels/case_00546_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00153.nii.gz",
+            "label": "labels/case_00153_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00558.nii.gz",
+            "label": "labels/case_00558_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00024.nii.gz",
+            "label": "labels/case_00024_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00116.nii.gz",
+            "label": "labels/case_00116_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00572.nii.gz",
+            "label": "labels/case_00572_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00094.nii.gz",
+            "label": "labels/case_00094_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00077.nii.gz",
+            "label": "labels/case_00077_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00273.nii.gz",
+            "label": "labels/case_00273_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00263.nii.gz",
+            "label": "labels/case_00263_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00549.nii.gz",
+            "label": "labels/case_00549_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00471.nii.gz",
+            "label": "labels/case_00471_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00083.nii.gz",
+            "label": "labels/case_00083_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00075.nii.gz",
+            "label": "labels/case_00075_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00535.nii.gz",
+            "label": "labels/case_00535_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00538.nii.gz",
+            "label": "labels/case_00538_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00059.nii.gz",
+            "label": "labels/case_00059_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00481.nii.gz",
+            "label": "labels/case_00481_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00092.nii.gz",
+            "label": "labels/case_00092_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00236.nii.gz",
+            "label": "labels/case_00236_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00165.nii.gz",
+            "label": "labels/case_00165_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00206.nii.gz",
+            "label": "labels/case_00206_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00157.nii.gz",
+            "label": "labels/case_00157_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00027.nii.gz",
+            "label": "labels/case_00027_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00180.nii.gz",
+            "label": "labels/case_00180_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00253.nii.gz",
+            "label": "labels/case_00253_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00176.nii.gz",
+            "label": "labels/case_00176_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00170.nii.gz",
+            "label": "labels/case_00170_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00457.nii.gz",
+            "label": "labels/case_00457_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00213.nii.gz",
+            "label": "labels/case_00213_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00544.nii.gz",
+            "label": "labels/case_00544_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00261.nii.gz",
+            "label": "labels/case_00261_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00515.nii.gz",
+            "label": "labels/case_00515_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00125.nii.gz",
+            "label": "labels/case_00125_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00159.nii.gz",
+            "label": "labels/case_00159_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00169.nii.gz",
+            "label": "labels/case_00169_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00139.nii.gz",
+            "label": "labels/case_00139_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00006.nii.gz",
+            "label": "labels/case_00006_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00085.nii.gz",
+            "label": "labels/case_00085_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00070.nii.gz",
+            "label": "labels/case_00070_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00198.nii.gz",
+            "label": "labels/case_00198_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00182.nii.gz",
+            "label": "labels/case_00182_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00109.nii.gz",
+            "label": "labels/case_00109_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00251.nii.gz",
+            "label": "labels/case_00251_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00573.nii.gz",
+            "label": "labels/case_00573_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00292.nii.gz",
+            "label": "labels/case_00292_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00171.nii.gz",
+            "label": "labels/case_00171_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00011.nii.gz",
+            "label": "labels/case_00011_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00047.nii.gz",
+            "label": "labels/case_00047_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00124.nii.gz",
+            "label": "labels/case_00124_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00575.nii.gz",
+            "label": "labels/case_00575_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00074.nii.gz",
+            "label": "labels/case_00074_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00103.nii.gz",
+            "label": "labels/case_00103_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00038.nii.gz",
+            "label": "labels/case_00038_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00288.nii.gz",
+            "label": "labels/case_00288_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00108.nii.gz",
+            "label": "labels/case_00108_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00466.nii.gz",
+            "label": "labels/case_00466_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00008.nii.gz",
+            "label": "labels/case_00008_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00560.nii.gz",
+            "label": "labels/case_00560_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00230.nii.gz",
+            "label": "labels/case_00230_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00245.nii.gz",
+            "label": "labels/case_00245_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00542.nii.gz",
+            "label": "labels/case_00542_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00586.nii.gz",
+            "label": "labels/case_00586_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00556.nii.gz",
+            "label": "labels/case_00556_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00433.nii.gz",
+            "label": "labels/case_00433_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00224.nii.gz",
+            "label": "labels/case_00224_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00416.nii.gz",
+            "label": "labels/case_00416_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00112.nii.gz",
+            "label": "labels/case_00112_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00513.nii.gz",
+            "label": "labels/case_00513_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00582.nii.gz",
+            "label": "labels/case_00582_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00528.nii.gz",
+            "label": "labels/case_00528_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00555.nii.gz",
+            "label": "labels/case_00555_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00240.nii.gz",
+            "label": "labels/case_00240_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00161.nii.gz",
+            "label": "labels/case_00161_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00056.nii.gz",
+            "label": "labels/case_00056_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00423.nii.gz",
+            "label": "labels/case_00423_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00135.nii.gz",
+            "label": "labels/case_00135_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00588.nii.gz",
+            "label": "labels/case_00588_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00262.nii.gz",
+            "label": "labels/case_00262_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00284.nii.gz",
+            "label": "labels/case_00284_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00489.nii.gz",
+            "label": "labels/case_00489_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00065.nii.gz",
+            "label": "labels/case_00065_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00480.nii.gz",
+            "label": "labels/case_00480_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00189.nii.gz",
+            "label": "labels/case_00189_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00019.nii.gz",
+            "label": "labels/case_00019_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00199.nii.gz",
+            "label": "labels/case_00199_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00105.nii.gz",
+            "label": "labels/case_00105_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00102.nii.gz",
+            "label": "labels/case_00102_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00550.nii.gz",
+            "label": "labels/case_00550_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00181.nii.gz",
+            "label": "labels/case_00181_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00004.nii.gz",
+            "label": "labels/case_00004_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00093.nii.gz",
+            "label": "labels/case_00093_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00130.nii.gz",
+            "label": "labels/case_00130_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00490.nii.gz",
+            "label": "labels/case_00490_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00570.nii.gz",
+            "label": "labels/case_00570_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00196.nii.gz",
+            "label": "labels/case_00196_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00237.nii.gz",
+            "label": "labels/case_00237_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00565.nii.gz",
+            "label": "labels/case_00565_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00119.nii.gz",
+            "label": "labels/case_00119_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00068.nii.gz",
+            "label": "labels/case_00068_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00066.nii.gz",
+            "label": "labels/case_00066_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00585.nii.gz",
+            "label": "labels/case_00585_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00061.nii.gz",
+            "label": "labels/case_00061_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00505.nii.gz",
+            "label": "labels/case_00505_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00291.nii.gz",
+            "label": "labels/case_00291_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00486.nii.gz",
+            "label": "labels/case_00486_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00156.nii.gz",
+            "label": "labels/case_00156_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00155.nii.gz",
+            "label": "labels/case_00155_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00195.nii.gz",
+            "label": "labels/case_00195_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00076.nii.gz",
+            "label": "labels/case_00076_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00425.nii.gz",
+            "label": "labels/case_00425_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00212.nii.gz",
+            "label": "labels/case_00212_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00483.nii.gz",
+            "label": "labels/case_00483_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00420.nii.gz",
+            "label": "labels/case_00420_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00067.nii.gz",
+            "label": "labels/case_00067_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00508.nii.gz",
+            "label": "labels/case_00508_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00279.nii.gz",
+            "label": "labels/case_00279_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00493.nii.gz",
+            "label": "labels/case_00493_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00097.nii.gz",
+            "label": "labels/case_00097_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00040.nii.gz",
+            "label": "labels/case_00040_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00028.nii.gz",
+            "label": "labels/case_00028_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00022.nii.gz",
+            "label": "labels/case_00022_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00210.nii.gz",
+            "label": "labels/case_00210_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00274.nii.gz",
+            "label": "labels/case_00274_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00035.nii.gz",
+            "label": "labels/case_00035_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00453.nii.gz",
+            "label": "labels/case_00453_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00434.nii.gz",
+            "label": "labels/case_00434_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00557.nii.gz",
+            "label": "labels/case_00557_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00200.nii.gz",
+            "label": "labels/case_00200_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00256.nii.gz",
+            "label": "labels/case_00256_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00080.nii.gz",
+            "label": "labels/case_00080_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00032.nii.gz",
+            "label": "labels/case_00032_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00217.nii.gz",
+            "label": "labels/case_00217_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00403.nii.gz",
+            "label": "labels/case_00403_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00232.nii.gz",
+            "label": "labels/case_00232_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00239.nii.gz",
+            "label": "labels/case_00239_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00229.nii.gz",
+            "label": "labels/case_00229_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00207.nii.gz",
+            "label": "labels/case_00207_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00046.nii.gz",
+            "label": "labels/case_00046_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00424.nii.gz",
+            "label": "labels/case_00424_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00228.nii.gz",
+            "label": "labels/case_00228_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00025.nii.gz",
+            "label": "labels/case_00025_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00089.nii.gz",
+            "label": "labels/case_00089_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00151.nii.gz",
+            "label": "labels/case_00151_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00133.nii.gz",
+            "label": "labels/case_00133_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00122.nii.gz",
+            "label": "labels/case_00122_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00187.nii.gz",
+            "label": "labels/case_00187_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00220.nii.gz",
+            "label": "labels/case_00220_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00023.nii.gz",
+            "label": "labels/case_00023_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00408.nii.gz",
+            "label": "labels/case_00408_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00211.nii.gz",
+            "label": "labels/case_00211_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00150.nii.gz",
+            "label": "labels/case_00150_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00249.nii.gz",
+            "label": "labels/case_00249_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00149.nii.gz",
+            "label": "labels/case_00149_seg.nii.gz"
+        }
+    ],
+    "test": [
+        {
+            "image": "images/case_00530.nii.gz",
+            "label": "labels/case_00530_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00146.nii.gz",
+            "label": "labels/case_00146_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00459.nii.gz",
+            "label": "labels/case_00459_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00285.nii.gz",
+            "label": "labels/case_00285_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00496.nii.gz",
+            "label": "labels/case_00496_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00507.nii.gz",
+            "label": "labels/case_00507_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00401.nii.gz",
+            "label": "labels/case_00401_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00088.nii.gz",
+            "label": "labels/case_00088_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00071.nii.gz",
+            "label": "labels/case_00071_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00233.nii.gz",
+            "label": "labels/case_00233_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00522.nii.gz",
+            "label": "labels/case_00522_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00041.nii.gz",
+            "label": "labels/case_00041_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00164.nii.gz",
+            "label": "labels/case_00164_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00152.nii.gz",
+            "label": "labels/case_00152_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00010.nii.gz",
+            "label": "labels/case_00010_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00455.nii.gz",
+            "label": "labels/case_00455_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00078.nii.gz",
+            "label": "labels/case_00078_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00223.nii.gz",
+            "label": "labels/case_00223_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00461.nii.gz",
+            "label": "labels/case_00461_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00415.nii.gz",
+            "label": "labels/case_00415_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00484.nii.gz",
+            "label": "labels/case_00484_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00405.nii.gz",
+            "label": "labels/case_00405_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00057.nii.gz",
+            "label": "labels/case_00057_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00137.nii.gz",
+            "label": "labels/case_00137_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00419.nii.gz",
+            "label": "labels/case_00419_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00432.nii.gz",
+            "label": "labels/case_00432_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00184.nii.gz",
+            "label": "labels/case_00184_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00414.nii.gz",
+            "label": "labels/case_00414_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00091.nii.gz",
+            "label": "labels/case_00091_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00472.nii.gz",
+            "label": "labels/case_00472_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00467.nii.gz",
+            "label": "labels/case_00467_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00034.nii.gz",
+            "label": "labels/case_00034_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00413.nii.gz",
+            "label": "labels/case_00413_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00293.nii.gz",
+            "label": "labels/case_00293_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00259.nii.gz",
+            "label": "labels/case_00259_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00295.nii.gz",
+            "label": "labels/case_00295_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00438.nii.gz",
+            "label": "labels/case_00438_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00474.nii.gz",
+            "label": "labels/case_00474_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00117.nii.gz",
+            "label": "labels/case_00117_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00132.nii.gz",
+            "label": "labels/case_00132_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00183.nii.gz",
+            "label": "labels/case_00183_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00539.nii.gz",
+            "label": "labels/case_00539_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00501.nii.gz",
+            "label": "labels/case_00501_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00173.nii.gz",
+            "label": "labels/case_00173_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00096.nii.gz",
+            "label": "labels/case_00096_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00267.nii.gz",
+            "label": "labels/case_00267_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00197.nii.gz",
+            "label": "labels/case_00197_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00264.nii.gz",
+            "label": "labels/case_00264_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00099.nii.gz",
+            "label": "labels/case_00099_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00227.nii.gz",
+            "label": "labels/case_00227_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00063.nii.gz",
+            "label": "labels/case_00063_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00447.nii.gz",
+            "label": "labels/case_00447_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00444.nii.gz",
+            "label": "labels/case_00444_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00563.nii.gz",
+            "label": "labels/case_00563_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00054.nii.gz",
+            "label": "labels/case_00054_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00012.nii.gz",
+            "label": "labels/case_00012_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00009.nii.gz",
+            "label": "labels/case_00009_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00502.nii.gz",
+            "label": "labels/case_00502_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00450.nii.gz",
+            "label": "labels/case_00450_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00015.nii.gz",
+            "label": "labels/case_00015_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00017.nii.gz",
+            "label": "labels/case_00017_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00120.nii.gz",
+            "label": "labels/case_00120_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00271.nii.gz",
+            "label": "labels/case_00271_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00114.nii.gz",
+            "label": "labels/case_00114_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00190.nii.gz",
+            "label": "labels/case_00190_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00429.nii.gz",
+            "label": "labels/case_00429_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00185.nii.gz",
+            "label": "labels/case_00185_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00037.nii.gz",
+            "label": "labels/case_00037_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00430.nii.gz",
+            "label": "labels/case_00430_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00449.nii.gz",
+            "label": "labels/case_00449_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00464.nii.gz",
+            "label": "labels/case_00464_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00504.nii.gz",
+            "label": "labels/case_00504_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00517.nii.gz",
+            "label": "labels/case_00517_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00465.nii.gz",
+            "label": "labels/case_00465_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00148.nii.gz",
+            "label": "labels/case_00148_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00468.nii.gz",
+            "label": "labels/case_00468_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00576.nii.gz",
+            "label": "labels/case_00576_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00126.nii.gz",
+            "label": "labels/case_00126_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00258.nii.gz",
+            "label": "labels/case_00258_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00509.nii.gz",
+            "label": "labels/case_00509_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00278.nii.gz",
+            "label": "labels/case_00278_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00506.nii.gz",
+            "label": "labels/case_00506_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00138.nii.gz",
+            "label": "labels/case_00138_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00567.nii.gz",
+            "label": "labels/case_00567_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00208.nii.gz",
+            "label": "labels/case_00208_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00512.nii.gz",
+            "label": "labels/case_00512_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00013.nii.gz",
+            "label": "labels/case_00013_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00110.nii.gz",
+            "label": "labels/case_00110_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00214.nii.gz",
+            "label": "labels/case_00214_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00055.nii.gz",
+            "label": "labels/case_00055_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00244.nii.gz",
+            "label": "labels/case_00244_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00175.nii.gz",
+            "label": "labels/case_00175_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00020.nii.gz",
+            "label": "labels/case_00020_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00410.nii.gz",
+            "label": "labels/case_00410_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00246.nii.gz",
+            "label": "labels/case_00246_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00499.nii.gz",
+            "label": "labels/case_00499_seg.nii.gz"
+        },
+        {
+            "image": "images/case_00441.nii.gz",
+            "label": "labels/case_00441_seg.nii.gz"
+        }
+    ]
+}

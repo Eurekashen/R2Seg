@@ -1,0 +1,1707 @@
+{
+    "site": "lung",
+    "description": "non-small cell lung tumor segmentation",
+    "DOI": "10.7937/K9/TCIA.2015.PF0M9REI",
+    "licence": "CC-BY-SA 3.0",
+    "release": "1.0 22/10/2020",
+    "tensorImageSize": "3D",
+    "modality": {
+        "0": "CT"
+    },
+    "labels": {
+        "0": "background",
+        "1": "lung",
+        "2": "heart",
+        "3": "esophagus",
+        "4": "spinal cord",
+        "5": "tumor"
+    },
+    "train": [
+        {
+            "image": "images/LUNG1-353_CT.nii.gz",
+            "label": "labels/LUNG1-353_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-273_CT.nii.gz",
+            "label": "labels/LUNG1-273_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-414_CT.nii.gz",
+            "label": "labels/LUNG1-414_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-009_CT.nii.gz",
+            "label": "labels/LUNG1-009_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-375_CT.nii.gz",
+            "label": "labels/LUNG1-375_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-243_CT.nii.gz",
+            "label": "labels/LUNG1-243_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-069_CT.nii.gz",
+            "label": "labels/LUNG1-069_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-267_CT.nii.gz",
+            "label": "labels/LUNG1-267_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-244_CT.nii.gz",
+            "label": "labels/LUNG1-244_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-153_CT.nii.gz",
+            "label": "labels/LUNG1-153_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-019_CT.nii.gz",
+            "label": "labels/LUNG1-019_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-406_CT.nii.gz",
+            "label": "labels/LUNG1-406_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-288_CT.nii.gz",
+            "label": "labels/LUNG1-288_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-413_CT.nii.gz",
+            "label": "labels/LUNG1-413_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-272_CT.nii.gz",
+            "label": "labels/LUNG1-272_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-235_CT.nii.gz",
+            "label": "labels/LUNG1-235_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-215_CT.nii.gz",
+            "label": "labels/LUNG1-215_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-405_CT.nii.gz",
+            "label": "labels/LUNG1-405_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-020_CT.nii.gz",
+            "label": "labels/LUNG1-020_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-027_CT.nii.gz",
+            "label": "labels/LUNG1-027_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-218_CT.nii.gz",
+            "label": "labels/LUNG1-218_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-123_CT.nii.gz",
+            "label": "labels/LUNG1-123_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-348_CT.nii.gz",
+            "label": "labels/LUNG1-348_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-124_CT.nii.gz",
+            "label": "labels/LUNG1-124_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-041_CT.nii.gz",
+            "label": "labels/LUNG1-041_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-028_CT.nii.gz",
+            "label": "labels/LUNG1-028_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-279_CT.nii.gz",
+            "label": "labels/LUNG1-279_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-291_CT.nii.gz",
+            "label": "labels/LUNG1-291_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-234_CT.nii.gz",
+            "label": "labels/LUNG1-234_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-283_CT.nii.gz",
+            "label": "labels/LUNG1-283_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-013_CT.nii.gz",
+            "label": "labels/LUNG1-013_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-387_CT.nii.gz",
+            "label": "labels/LUNG1-387_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-404_CT.nii.gz",
+            "label": "labels/LUNG1-404_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-177_CT.nii.gz",
+            "label": "labels/LUNG1-177_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-137_CT.nii.gz",
+            "label": "labels/LUNG1-137_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-074_CT.nii.gz",
+            "label": "labels/LUNG1-074_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-325_CT.nii.gz",
+            "label": "labels/LUNG1-325_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-409_CT.nii.gz",
+            "label": "labels/LUNG1-409_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-327_CT.nii.gz",
+            "label": "labels/LUNG1-327_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-120_CT.nii.gz",
+            "label": "labels/LUNG1-120_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-054_CT.nii.gz",
+            "label": "labels/LUNG1-054_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-067_CT.nii.gz",
+            "label": "labels/LUNG1-067_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-268_CT.nii.gz",
+            "label": "labels/LUNG1-268_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-139_CT.nii.gz",
+            "label": "labels/LUNG1-139_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-362_CT.nii.gz",
+            "label": "labels/LUNG1-362_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-294_CT.nii.gz",
+            "label": "labels/LUNG1-294_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-039_CT.nii.gz",
+            "label": "labels/LUNG1-039_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-106_CT.nii.gz",
+            "label": "labels/LUNG1-106_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-001_CT.nii.gz",
+            "label": "labels/LUNG1-001_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-084_CT.nii.gz",
+            "label": "labels/LUNG1-084_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-107_CT.nii.gz",
+            "label": "labels/LUNG1-107_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-307_CT.nii.gz",
+            "label": "labels/LUNG1-307_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-204_CT.nii.gz",
+            "label": "labels/LUNG1-204_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-173_CT.nii.gz",
+            "label": "labels/LUNG1-173_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-192_CT.nii.gz",
+            "label": "labels/LUNG1-192_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-310_CT.nii.gz",
+            "label": "labels/LUNG1-310_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-155_CT.nii.gz",
+            "label": "labels/LUNG1-155_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-356_CT.nii.gz",
+            "label": "labels/LUNG1-356_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-119_CT.nii.gz",
+            "label": "labels/LUNG1-119_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-321_CT.nii.gz",
+            "label": "labels/LUNG1-321_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-005_CT.nii.gz",
+            "label": "labels/LUNG1-005_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-233_CT.nii.gz",
+            "label": "labels/LUNG1-233_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-018_CT.nii.gz",
+            "label": "labels/LUNG1-018_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-036_CT.nii.gz",
+            "label": "labels/LUNG1-036_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-071_CT.nii.gz",
+            "label": "labels/LUNG1-071_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-363_CT.nii.gz",
+            "label": "labels/LUNG1-363_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-002_CT.nii.gz",
+            "label": "labels/LUNG1-002_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-141_CT.nii.gz",
+            "label": "labels/LUNG1-141_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-349_CT.nii.gz",
+            "label": "labels/LUNG1-349_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-114_CT.nii.gz",
+            "label": "labels/LUNG1-114_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-040_CT.nii.gz",
+            "label": "labels/LUNG1-040_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-095_CT.nii.gz",
+            "label": "labels/LUNG1-095_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-198_CT.nii.gz",
+            "label": "labels/LUNG1-198_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-193_CT.nii.gz",
+            "label": "labels/LUNG1-193_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-394_CT.nii.gz",
+            "label": "labels/LUNG1-394_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-046_CT.nii.gz",
+            "label": "labels/LUNG1-046_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-214_CT.nii.gz",
+            "label": "labels/LUNG1-214_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-062_CT.nii.gz",
+            "label": "labels/LUNG1-062_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-354_CT.nii.gz",
+            "label": "labels/LUNG1-354_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-052_CT.nii.gz",
+            "label": "labels/LUNG1-052_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-131_CT.nii.gz",
+            "label": "labels/LUNG1-131_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-065_CT.nii.gz",
+            "label": "labels/LUNG1-065_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-174_CT.nii.gz",
+            "label": "labels/LUNG1-174_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-043_CT.nii.gz",
+            "label": "labels/LUNG1-043_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-133_CT.nii.gz",
+            "label": "labels/LUNG1-133_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-302_CT.nii.gz",
+            "label": "labels/LUNG1-302_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-167_CT.nii.gz",
+            "label": "labels/LUNG1-167_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-182_CT.nii.gz",
+            "label": "labels/LUNG1-182_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-063_CT.nii.gz",
+            "label": "labels/LUNG1-063_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-380_CT.nii.gz",
+            "label": "labels/LUNG1-380_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-281_CT.nii.gz",
+            "label": "labels/LUNG1-281_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-094_CT.nii.gz",
+            "label": "labels/LUNG1-094_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-103_CT.nii.gz",
+            "label": "labels/LUNG1-103_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-076_CT.nii.gz",
+            "label": "labels/LUNG1-076_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-396_CT.nii.gz",
+            "label": "labels/LUNG1-396_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-280_CT.nii.gz",
+            "label": "labels/LUNG1-280_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-390_CT.nii.gz",
+            "label": "labels/LUNG1-390_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-240_CT.nii.gz",
+            "label": "labels/LUNG1-240_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-143_CT.nii.gz",
+            "label": "labels/LUNG1-143_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-391_CT.nii.gz",
+            "label": "labels/LUNG1-391_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-209_CT.nii.gz",
+            "label": "labels/LUNG1-209_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-330_CT.nii.gz",
+            "label": "labels/LUNG1-330_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-360_CT.nii.gz",
+            "label": "labels/LUNG1-360_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-316_CT.nii.gz",
+            "label": "labels/LUNG1-316_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-224_CT.nii.gz",
+            "label": "labels/LUNG1-224_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-057_CT.nii.gz",
+            "label": "labels/LUNG1-057_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-166_CT.nii.gz",
+            "label": "labels/LUNG1-166_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-105_CT.nii.gz",
+            "label": "labels/LUNG1-105_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-386_CT.nii.gz",
+            "label": "labels/LUNG1-386_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-068_CT.nii.gz",
+            "label": "labels/LUNG1-068_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-338_CT.nii.gz",
+            "label": "labels/LUNG1-338_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-196_CT.nii.gz",
+            "label": "labels/LUNG1-196_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-381_CT.nii.gz",
+            "label": "labels/LUNG1-381_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-042_CT.nii.gz",
+            "label": "labels/LUNG1-042_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-277_CT.nii.gz",
+            "label": "labels/LUNG1-277_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-285_CT.nii.gz",
+            "label": "labels/LUNG1-285_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-006_CT.nii.gz",
+            "label": "labels/LUNG1-006_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-418_CT.nii.gz",
+            "label": "labels/LUNG1-418_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-350_CT.nii.gz",
+            "label": "labels/LUNG1-350_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-237_CT.nii.gz",
+            "label": "labels/LUNG1-237_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-205_CT.nii.gz",
+            "label": "labels/LUNG1-205_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-264_CT.nii.gz",
+            "label": "labels/LUNG1-264_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-219_CT.nii.gz",
+            "label": "labels/LUNG1-219_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-359_CT.nii.gz",
+            "label": "labels/LUNG1-359_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-087_CT.nii.gz",
+            "label": "labels/LUNG1-087_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-156_CT.nii.gz",
+            "label": "labels/LUNG1-156_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-395_CT.nii.gz",
+            "label": "labels/LUNG1-395_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-108_CT.nii.gz",
+            "label": "labels/LUNG1-108_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-113_CT.nii.gz",
+            "label": "labels/LUNG1-113_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-093_CT.nii.gz",
+            "label": "labels/LUNG1-093_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-154_CT.nii.gz",
+            "label": "labels/LUNG1-154_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-187_CT.nii.gz",
+            "label": "labels/LUNG1-187_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-061_CT.nii.gz",
+            "label": "labels/LUNG1-061_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-270_CT.nii.gz",
+            "label": "labels/LUNG1-270_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-184_CT.nii.gz",
+            "label": "labels/LUNG1-184_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-164_CT.nii.gz",
+            "label": "labels/LUNG1-164_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-104_CT.nii.gz",
+            "label": "labels/LUNG1-104_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-029_CT.nii.gz",
+            "label": "labels/LUNG1-029_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-401_CT.nii.gz",
+            "label": "labels/LUNG1-401_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-031_CT.nii.gz",
+            "label": "labels/LUNG1-031_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-305_CT.nii.gz",
+            "label": "labels/LUNG1-305_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-056_CT.nii.gz",
+            "label": "labels/LUNG1-056_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-199_CT.nii.gz",
+            "label": "labels/LUNG1-199_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-077_CT.nii.gz",
+            "label": "labels/LUNG1-077_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-127_CT.nii.gz",
+            "label": "labels/LUNG1-127_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-116_CT.nii.gz",
+            "label": "labels/LUNG1-116_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-064_CT.nii.gz",
+            "label": "labels/LUNG1-064_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-297_CT.nii.gz",
+            "label": "labels/LUNG1-297_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-393_CT.nii.gz",
+            "label": "labels/LUNG1-393_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-236_CT.nii.gz",
+            "label": "labels/LUNG1-236_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-328_CT.nii.gz",
+            "label": "labels/LUNG1-328_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-212_CT.nii.gz",
+            "label": "labels/LUNG1-212_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-207_CT.nii.gz",
+            "label": "labels/LUNG1-207_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-293_CT.nii.gz",
+            "label": "labels/LUNG1-293_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-073_CT.nii.gz",
+            "label": "labels/LUNG1-073_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-078_CT.nii.gz",
+            "label": "labels/LUNG1-078_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-168_CT.nii.gz",
+            "label": "labels/LUNG1-168_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-340_CT.nii.gz",
+            "label": "labels/LUNG1-340_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-210_CT.nii.gz",
+            "label": "labels/LUNG1-210_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-217_CT.nii.gz",
+            "label": "labels/LUNG1-217_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-202_CT.nii.gz",
+            "label": "labels/LUNG1-202_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-402_CT.nii.gz",
+            "label": "labels/LUNG1-402_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-185_CT.nii.gz",
+            "label": "labels/LUNG1-185_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-037_CT.nii.gz",
+            "label": "labels/LUNG1-037_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-010_CT.nii.gz",
+            "label": "labels/LUNG1-010_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-344_CT.nii.gz",
+            "label": "labels/LUNG1-344_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-323_CT.nii.gz",
+            "label": "labels/LUNG1-323_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-284_CT.nii.gz",
+            "label": "labels/LUNG1-284_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-112_CT.nii.gz",
+            "label": "labels/LUNG1-112_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-101_CT.nii.gz",
+            "label": "labels/LUNG1-101_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-383_CT.nii.gz",
+            "label": "labels/LUNG1-383_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-058_CT.nii.gz",
+            "label": "labels/LUNG1-058_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-007_CT.nii.gz",
+            "label": "labels/LUNG1-007_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-172_CT.nii.gz",
+            "label": "labels/LUNG1-172_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-134_CT.nii.gz",
+            "label": "labels/LUNG1-134_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-130_CT.nii.gz",
+            "label": "labels/LUNG1-130_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-337_CT.nii.gz",
+            "label": "labels/LUNG1-337_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-189_CT.nii.gz",
+            "label": "labels/LUNG1-189_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-140_CT.nii.gz",
+            "label": "labels/LUNG1-140_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-245_CT.nii.gz",
+            "label": "labels/LUNG1-245_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-008_CT.nii.gz",
+            "label": "labels/LUNG1-008_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-257_CT.nii.gz",
+            "label": "labels/LUNG1-257_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-132_CT.nii.gz",
+            "label": "labels/LUNG1-132_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-299_CT.nii.gz",
+            "label": "labels/LUNG1-299_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-145_CT.nii.gz",
+            "label": "labels/LUNG1-145_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-183_CT.nii.gz",
+            "label": "labels/LUNG1-183_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-315_CT.nii.gz",
+            "label": "labels/LUNG1-315_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-121_CT.nii.gz",
+            "label": "labels/LUNG1-121_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-365_CT.nii.gz",
+            "label": "labels/LUNG1-365_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-179_CT.nii.gz",
+            "label": "labels/LUNG1-179_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-162_CT.nii.gz",
+            "label": "labels/LUNG1-162_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-109_CT.nii.gz",
+            "label": "labels/LUNG1-109_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-329_CT.nii.gz",
+            "label": "labels/LUNG1-329_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-309_CT.nii.gz",
+            "label": "labels/LUNG1-309_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-248_CT.nii.gz",
+            "label": "labels/LUNG1-248_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-314_CT.nii.gz",
+            "label": "labels/LUNG1-314_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-331_CT.nii.gz",
+            "label": "labels/LUNG1-331_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-091_CT.nii.gz",
+            "label": "labels/LUNG1-091_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-345_CT.nii.gz",
+            "label": "labels/LUNG1-345_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-181_CT.nii.gz",
+            "label": "labels/LUNG1-181_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-161_CT.nii.gz",
+            "label": "labels/LUNG1-161_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-367_CT.nii.gz",
+            "label": "labels/LUNG1-367_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-148_CT.nii.gz",
+            "label": "labels/LUNG1-148_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-147_CT.nii.gz",
+            "label": "labels/LUNG1-147_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-269_CT.nii.gz",
+            "label": "labels/LUNG1-269_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-286_CT.nii.gz",
+            "label": "labels/LUNG1-286_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-213_CT.nii.gz",
+            "label": "labels/LUNG1-213_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-160_CT.nii.gz",
+            "label": "labels/LUNG1-160_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-050_CT.nii.gz",
+            "label": "labels/LUNG1-050_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-033_CT.nii.gz",
+            "label": "labels/LUNG1-033_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-200_CT.nii.gz",
+            "label": "labels/LUNG1-200_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-216_CT.nii.gz",
+            "label": "labels/LUNG1-216_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-298_CT.nii.gz",
+            "label": "labels/LUNG1-298_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-369_CT.nii.gz",
+            "label": "labels/LUNG1-369_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-034_CT.nii.gz",
+            "label": "labels/LUNG1-034_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-372_CT.nii.gz",
+            "label": "labels/LUNG1-372_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-110_CT.nii.gz",
+            "label": "labels/LUNG1-110_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-226_CT.nii.gz",
+            "label": "labels/LUNG1-226_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-089_CT.nii.gz",
+            "label": "labels/LUNG1-089_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-412_CT.nii.gz",
+            "label": "labels/LUNG1-412_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-163_CT.nii.gz",
+            "label": "labels/LUNG1-163_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-016_CT.nii.gz",
+            "label": "labels/LUNG1-016_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-055_CT.nii.gz",
+            "label": "labels/LUNG1-055_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-415_CT.nii.gz",
+            "label": "labels/LUNG1-415_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-318_CT.nii.gz",
+            "label": "labels/LUNG1-318_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-265_CT.nii.gz",
+            "label": "labels/LUNG1-265_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-201_CT.nii.gz",
+            "label": "labels/LUNG1-201_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-111_CT.nii.gz",
+            "label": "labels/LUNG1-111_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-296_CT.nii.gz",
+            "label": "labels/LUNG1-296_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-366_CT.nii.gz",
+            "label": "labels/LUNG1-366_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-247_CT.nii.gz",
+            "label": "labels/LUNG1-247_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-255_CT.nii.gz",
+            "label": "labels/LUNG1-255_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-047_CT.nii.gz",
+            "label": "labels/LUNG1-047_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-151_CT.nii.gz",
+            "label": "labels/LUNG1-151_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-014_CT.nii.gz",
+            "label": "labels/LUNG1-014_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-195_CT.nii.gz",
+            "label": "labels/LUNG1-195_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-385_CT.nii.gz",
+            "label": "labels/LUNG1-385_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-122_CT.nii.gz",
+            "label": "labels/LUNG1-122_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-092_CT.nii.gz",
+            "label": "labels/LUNG1-092_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-190_CT.nii.gz",
+            "label": "labels/LUNG1-190_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-416_CT.nii.gz",
+            "label": "labels/LUNG1-416_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-246_CT.nii.gz",
+            "label": "labels/LUNG1-246_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-252_CT.nii.gz",
+            "label": "labels/LUNG1-252_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-249_CT.nii.gz",
+            "label": "labels/LUNG1-249_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-410_CT.nii.gz",
+            "label": "labels/LUNG1-410_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-420_CT.nii.gz",
+            "label": "labels/LUNG1-420_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-118_CT.nii.gz",
+            "label": "labels/LUNG1-118_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-191_CT.nii.gz",
+            "label": "labels/LUNG1-191_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-306_CT.nii.gz",
+            "label": "labels/LUNG1-306_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-169_CT.nii.gz",
+            "label": "labels/LUNG1-169_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-351_CT.nii.gz",
+            "label": "labels/LUNG1-351_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-066_CT.nii.gz",
+            "label": "labels/LUNG1-066_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-115_CT.nii.gz",
+            "label": "labels/LUNG1-115_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-399_CT.nii.gz",
+            "label": "labels/LUNG1-399_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-011_CT.nii.gz",
+            "label": "labels/LUNG1-011_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-126_CT.nii.gz",
+            "label": "labels/LUNG1-126_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-335_CT.nii.gz",
+            "label": "labels/LUNG1-335_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-097_CT.nii.gz",
+            "label": "labels/LUNG1-097_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-125_CT.nii.gz",
+            "label": "labels/LUNG1-125_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-051_CT.nii.gz",
+            "label": "labels/LUNG1-051_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-223_CT.nii.gz",
+            "label": "labels/LUNG1-223_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-128_CT.nii.gz",
+            "label": "labels/LUNG1-128_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-303_CT.nii.gz",
+            "label": "labels/LUNG1-303_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-171_CT.nii.gz",
+            "label": "labels/LUNG1-171_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-263_CT.nii.gz",
+            "label": "labels/LUNG1-263_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-012_CT.nii.gz",
+            "label": "labels/LUNG1-012_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-254_CT.nii.gz",
+            "label": "labels/LUNG1-254_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-206_CT.nii.gz",
+            "label": "labels/LUNG1-206_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-417_CT.nii.gz",
+            "label": "labels/LUNG1-417_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-389_CT.nii.gz",
+            "label": "labels/LUNG1-389_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-017_CT.nii.gz",
+            "label": "labels/LUNG1-017_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-098_CT.nii.gz",
+            "label": "labels/LUNG1-098_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-374_CT.nii.gz",
+            "label": "labels/LUNG1-374_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-259_CT.nii.gz",
+            "label": "labels/LUNG1-259_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-053_CT.nii.gz",
+            "label": "labels/LUNG1-053_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-096_CT.nii.gz",
+            "label": "labels/LUNG1-096_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-220_CT.nii.gz",
+            "label": "labels/LUNG1-220_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-149_CT.nii.gz",
+            "label": "labels/LUNG1-149_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-295_CT.nii.gz",
+            "label": "labels/LUNG1-295_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-421_CT.nii.gz",
+            "label": "labels/LUNG1-421_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-368_CT.nii.gz",
+            "label": "labels/LUNG1-368_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-392_CT.nii.gz",
+            "label": "labels/LUNG1-392_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-253_CT.nii.gz",
+            "label": "labels/LUNG1-253_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-088_CT.nii.gz",
+            "label": "labels/LUNG1-088_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-407_CT.nii.gz",
+            "label": "labels/LUNG1-407_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-222_CT.nii.gz",
+            "label": "labels/LUNG1-222_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-086_CT.nii.gz",
+            "label": "labels/LUNG1-086_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-342_CT.nii.gz",
+            "label": "labels/LUNG1-342_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-239_CT.nii.gz",
+            "label": "labels/LUNG1-239_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-075_CT.nii.gz",
+            "label": "labels/LUNG1-075_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-129_CT.nii.gz",
+            "label": "labels/LUNG1-129_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-312_CT.nii.gz",
+            "label": "labels/LUNG1-312_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-136_CT.nii.gz",
+            "label": "labels/LUNG1-136_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-411_CT.nii.gz",
+            "label": "labels/LUNG1-411_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-024_CT.nii.gz",
+            "label": "labels/LUNG1-024_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-083_CT.nii.gz",
+            "label": "labels/LUNG1-083_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-261_CT.nii.gz",
+            "label": "labels/LUNG1-261_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-322_CT.nii.gz",
+            "label": "labels/LUNG1-322_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-341_CT.nii.gz",
+            "label": "labels/LUNG1-341_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-021_CT.nii.gz",
+            "label": "labels/LUNG1-021_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-170_CT.nii.gz",
+            "label": "labels/LUNG1-170_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-378_CT.nii.gz",
+            "label": "labels/LUNG1-378_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-346_CT.nii.gz",
+            "label": "labels/LUNG1-346_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-175_CT.nii.gz",
+            "label": "labels/LUNG1-175_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-256_CT.nii.gz",
+            "label": "labels/LUNG1-256_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-347_CT.nii.gz",
+            "label": "labels/LUNG1-347_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-229_CT.nii.gz",
+            "label": "labels/LUNG1-229_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-287_CT.nii.gz",
+            "label": "labels/LUNG1-287_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-276_CT.nii.gz",
+            "label": "labels/LUNG1-276_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-333_CT.nii.gz",
+            "label": "labels/LUNG1-333_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-361_CT.nii.gz",
+            "label": "labels/LUNG1-361_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-203_CT.nii.gz",
+            "label": "labels/LUNG1-203_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-176_CT.nii.gz",
+            "label": "labels/LUNG1-176_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-194_CT.nii.gz",
+            "label": "labels/LUNG1-194_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-379_CT.nii.gz",
+            "label": "labels/LUNG1-379_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-022_CT.nii.gz",
+            "label": "labels/LUNG1-022_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-208_CT.nii.gz",
+            "label": "labels/LUNG1-208_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-032_CT.nii.gz",
+            "label": "labels/LUNG1-032_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-080_CT.nii.gz",
+            "label": "labels/LUNG1-080_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-398_CT.nii.gz",
+            "label": "labels/LUNG1-398_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-241_CT.nii.gz",
+            "label": "labels/LUNG1-241_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-090_CT.nii.gz",
+            "label": "labels/LUNG1-090_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-266_CT.nii.gz",
+            "label": "labels/LUNG1-266_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-026_CT.nii.gz",
+            "label": "labels/LUNG1-026_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-313_CT.nii.gz",
+            "label": "labels/LUNG1-313_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-311_CT.nii.gz",
+            "label": "labels/LUNG1-311_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-242_CT.nii.gz",
+            "label": "labels/LUNG1-242_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-049_CT.nii.gz",
+            "label": "labels/LUNG1-049_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-232_CT.nii.gz",
+            "label": "labels/LUNG1-232_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-227_CT.nii.gz",
+            "label": "labels/LUNG1-227_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-138_CT.nii.gz",
+            "label": "labels/LUNG1-138_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-400_CT.nii.gz",
+            "label": "labels/LUNG1-400_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-382_CT.nii.gz",
+            "label": "labels/LUNG1-382_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-371_CT.nii.gz",
+            "label": "labels/LUNG1-371_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-142_CT.nii.gz",
+            "label": "labels/LUNG1-142_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-079_CT.nii.gz",
+            "label": "labels/LUNG1-079_CT_seg.nii.gz"
+        }
+    ],
+    "test": [
+        {
+            "image": "images/LUNG1-048_CT.nii.gz",
+            "label": "labels/LUNG1-048_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-336_CT.nii.gz",
+            "label": "labels/LUNG1-336_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-339_CT.nii.gz",
+            "label": "labels/LUNG1-339_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-178_CT.nii.gz",
+            "label": "labels/LUNG1-178_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-260_CT.nii.gz",
+            "label": "labels/LUNG1-260_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-258_CT.nii.gz",
+            "label": "labels/LUNG1-258_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-015_CT.nii.gz",
+            "label": "labels/LUNG1-015_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-370_CT.nii.gz",
+            "label": "labels/LUNG1-370_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-251_CT.nii.gz",
+            "label": "labels/LUNG1-251_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-271_CT.nii.gz",
+            "label": "labels/LUNG1-271_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-180_CT.nii.gz",
+            "label": "labels/LUNG1-180_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-397_CT.nii.gz",
+            "label": "labels/LUNG1-397_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-188_CT.nii.gz",
+            "label": "labels/LUNG1-188_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-023_CT.nii.gz",
+            "label": "labels/LUNG1-023_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-355_CT.nii.gz",
+            "label": "labels/LUNG1-355_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-376_CT.nii.gz",
+            "label": "labels/LUNG1-376_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-099_CT.nii.gz",
+            "label": "labels/LUNG1-099_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-358_CT.nii.gz",
+            "label": "labels/LUNG1-358_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-300_CT.nii.gz",
+            "label": "labels/LUNG1-300_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-081_CT.nii.gz",
+            "label": "labels/LUNG1-081_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-422_CT.nii.gz",
+            "label": "labels/LUNG1-422_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-085_CT.nii.gz",
+            "label": "labels/LUNG1-085_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-146_CT.nii.gz",
+            "label": "labels/LUNG1-146_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-135_CT.nii.gz",
+            "label": "labels/LUNG1-135_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-186_CT.nii.gz",
+            "label": "labels/LUNG1-186_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-230_CT.nii.gz",
+            "label": "labels/LUNG1-230_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-304_CT.nii.gz",
+            "label": "labels/LUNG1-304_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-225_CT.nii.gz",
+            "label": "labels/LUNG1-225_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-364_CT.nii.gz",
+            "label": "labels/LUNG1-364_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-289_CT.nii.gz",
+            "label": "labels/LUNG1-289_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-060_CT.nii.gz",
+            "label": "labels/LUNG1-060_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-157_CT.nii.gz",
+            "label": "labels/LUNG1-157_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-070_CT.nii.gz",
+            "label": "labels/LUNG1-070_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-343_CT.nii.gz",
+            "label": "labels/LUNG1-343_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-003_CT.nii.gz",
+            "label": "labels/LUNG1-003_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-038_CT.nii.gz",
+            "label": "labels/LUNG1-038_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-326_CT.nii.gz",
+            "label": "labels/LUNG1-326_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-231_CT.nii.gz",
+            "label": "labels/LUNG1-231_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-152_CT.nii.gz",
+            "label": "labels/LUNG1-152_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-165_CT.nii.gz",
+            "label": "labels/LUNG1-165_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-308_CT.nii.gz",
+            "label": "labels/LUNG1-308_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-332_CT.nii.gz",
+            "label": "labels/LUNG1-332_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-044_CT.nii.gz",
+            "label": "labels/LUNG1-044_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-403_CT.nii.gz",
+            "label": "labels/LUNG1-403_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-419_CT.nii.gz",
+            "label": "labels/LUNG1-419_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-274_CT.nii.gz",
+            "label": "labels/LUNG1-274_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-059_CT.nii.gz",
+            "label": "labels/LUNG1-059_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-388_CT.nii.gz",
+            "label": "labels/LUNG1-388_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-290_CT.nii.gz",
+            "label": "labels/LUNG1-290_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-117_CT.nii.gz",
+            "label": "labels/LUNG1-117_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-211_CT.nii.gz",
+            "label": "labels/LUNG1-211_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-292_CT.nii.gz",
+            "label": "labels/LUNG1-292_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-384_CT.nii.gz",
+            "label": "labels/LUNG1-384_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-102_CT.nii.gz",
+            "label": "labels/LUNG1-102_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-250_CT.nii.gz",
+            "label": "labels/LUNG1-250_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-144_CT.nii.gz",
+            "label": "labels/LUNG1-144_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-082_CT.nii.gz",
+            "label": "labels/LUNG1-082_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-100_CT.nii.gz",
+            "label": "labels/LUNG1-100_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-025_CT.nii.gz",
+            "label": "labels/LUNG1-025_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-278_CT.nii.gz",
+            "label": "labels/LUNG1-278_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-352_CT.nii.gz",
+            "label": "labels/LUNG1-352_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-228_CT.nii.gz",
+            "label": "labels/LUNG1-228_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-373_CT.nii.gz",
+            "label": "labels/LUNG1-373_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-030_CT.nii.gz",
+            "label": "labels/LUNG1-030_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-301_CT.nii.gz",
+            "label": "labels/LUNG1-301_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-334_CT.nii.gz",
+            "label": "labels/LUNG1-334_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-282_CT.nii.gz",
+            "label": "labels/LUNG1-282_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-158_CT.nii.gz",
+            "label": "labels/LUNG1-158_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-408_CT.nii.gz",
+            "label": "labels/LUNG1-408_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-072_CT.nii.gz",
+            "label": "labels/LUNG1-072_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-221_CT.nii.gz",
+            "label": "labels/LUNG1-221_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-319_CT.nii.gz",
+            "label": "labels/LUNG1-319_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-238_CT.nii.gz",
+            "label": "labels/LUNG1-238_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-150_CT.nii.gz",
+            "label": "labels/LUNG1-150_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-004_CT.nii.gz",
+            "label": "labels/LUNG1-004_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-377_CT.nii.gz",
+            "label": "labels/LUNG1-377_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-262_CT.nii.gz",
+            "label": "labels/LUNG1-262_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-275_CT.nii.gz",
+            "label": "labels/LUNG1-275_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-320_CT.nii.gz",
+            "label": "labels/LUNG1-320_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-159_CT.nii.gz",
+            "label": "labels/LUNG1-159_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-357_CT.nii.gz",
+            "label": "labels/LUNG1-357_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-324_CT.nii.gz",
+            "label": "labels/LUNG1-324_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-045_CT.nii.gz",
+            "label": "labels/LUNG1-045_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-197_CT.nii.gz",
+            "label": "labels/LUNG1-197_CT_seg.nii.gz"
+        },
+        {
+            "image": "images/LUNG1-317_CT.nii.gz",
+            "label": "labels/LUNG1-317_CT_seg.nii.gz"
+        }
+    ]
+}
