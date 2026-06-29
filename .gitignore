@@ -147,3 +147,8 @@ scripts/eval_bladder.sh
 eval_outputs_sample_datasets/**/*.png
 scripts/tta_best_slices/
 scripts/R2Seg_img/
+CLAUDE.md
+findings.md
+progress.md
+task_plan.md
+tmp/
